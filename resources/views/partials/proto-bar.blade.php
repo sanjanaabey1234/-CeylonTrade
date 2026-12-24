@@ -10,7 +10,7 @@
     ];
     $path = '/'.ltrim(request()->path(), '/');
     $current = collect($roles)->first(fn ($r) => $r[1] !== '/' && str_starts_with($path, $r[1]))
-        ?? (str_starts_with($path, '/account') || str_starts_with($path, '/how') || str_starts_with($path, '/sell') || str_starts_with($path, '/login') ? $roles[1] : $roles[0]);
+        ?? (str_starts_with($path, '/account') || str_starts_with($path, '/wholesale') || str_starts_with($path, '/how') || str_starts_with($path, '/sell') || str_starts_with($path, '/login') ? $roles[1] : $roles[0]);
 @endphp
 <div class="bg-stone-900 text-stone-200 text-xs">
     <div class="mx-auto max-w-[1400px] px-4 h-9 flex items-center gap-3">

@@ -52,6 +52,7 @@
                 <a href="/shop/catalogue" class="hover:text-brand-700">Shop all</a>
                 <a href="/shop/category/handmade" class="hover:text-brand-700">Handmade</a>
                 <a href="/shop/category/electronics" class="hover:text-brand-700">Electronics</a>
+                <a href="/wholesale" class="hover:text-brand-700">Wholesale</a>
                 <a href="/shop/makers" class="hover:text-brand-700">Sellers</a>
                 <a href="/sell" class="hover:text-brand-700">Sell with us</a>
             </nav>
@@ -63,7 +64,7 @@
                         <option value="AU">Australia</option>
                     </select>
                 </label>
-                <a href="/account/orders" class="p-2 rounded-lg hover:bg-stone-100" title="My account"><x-icon name="user"/></a>
+                <a href="/account" class="p-2 rounded-lg hover:bg-stone-100" title="My account"><x-icon name="user"/></a>
                 <a href="/shop/cart" class="relative p-2 rounded-lg hover:bg-stone-100" title="Cart">
                     <x-icon name="cart"/>
                     <span class="absolute -top-0.5 -right-0.5 grid h-4 w-4 place-items-center rounded-full bg-saffron-500 text-[10px] font-bold text-white">2</span>
@@ -100,6 +101,7 @@
                 <p class="font-semibold text-white">Customers</p>
                 <ul class="mt-2 space-y-1 text-brand-200/80">
                     <li><a href="/account/orders" class="hover:text-white">Track an order</a></li>
+                    <li><a href="/wholesale" class="hover:text-white">Wholesale buyers</a></li>
                     <li><a href="/account/refunds" class="hover:text-white">Refunds & disputes</a></li>
                     <li><a href="/how-it-works" class="hover:text-white">Taxes & delivery</a></li>
                 </ul>

@@ -45,6 +45,21 @@
             </div>
         </x-card>
 
+        <x-card title="How do you want to sell it?" subtitle="One product can be sold both ways. Wholesale opens after retail; you can set it up now.">
+            <div id="pf-sell" tabindex="-1" class="flex flex-wrap gap-6 text-sm">
+                <label class="flex items-center gap-2"><input type="checkbox" x-model="sell.retail" class="rounded text-brand-700"> Retail: single items</label>
+                <label class="flex items-center gap-2"><input type="checkbox" x-model="sell.wholesale" class="rounded text-brand-700"> Wholesale: bulk orders</label>
+            </div>
+            <div x-show="sell.wholesale" x-cloak class="mt-4 grid gap-4 sm:grid-cols-4">
+                <label class="block text-sm font-medium text-stone-700">Minimum quantity<input type="number" min="2" step="1" x-model.number="sell.moq" class="mt-1 {{ $input }}"></label>
+                @foreach ([1, 3, 6] as $i => $times)
+                    <label class="block text-sm font-medium text-stone-700"><span x-text="'Each, from ' + (sell.moq > 1 ? sell.moq * {{ $times }} : '…')"></span><input type="number" min="0.01" step="0.01" x-model.number="sell.tiers[{{ $i }}]" class="mt-1 {{ $input }}"></label>
+                @endforeach
+                <p class="text-xs text-stone-500 sm:col-span-4">Prices in USD. Commission on wholesale is planned at 6–10%, depending on order value.</p>
+            </div>
+            <p x-show="errors.sell" x-cloak x-text="errors.sell" class="mt-2 text-xs text-rose-700"></p>
+        </x-card>
+
         <section class="rounded-xl bg-white ring-1 ring-stone-200 shadow-sm">
             <header class="border-b border-stone-100 px-5 py-3.5">
                 <h3 class="font-semibold text-stone-900"><span x-text="sub.name"></span> details</h3>
@@ -132,6 +147,16 @@ function productForm(config) {
         ...config,
         deptSlug: first.slug, subName: first.subs[0].name,
         base: { ...sample }, extra: {}, mats: ['Cotton'], errors: {},
+        sell: { retail: true, wholesale: false, moq: 50, tiers: ['', '', ''] },
+        sellError() {
+            const { retail, wholesale, moq, tiers: [a, b, c] } = this.sell;
+            if (!retail && !wholesale) return 'Choose retail, wholesale or both.';
+            if (!wholesale) return '';
+            if (!Number.isInteger(moq) || moq < 2) return 'Enter a minimum quantity of 2 or more.';
+            if (![a, b, c].every(v => v > 0)) return 'Fill in all three bulk prices.';
+            if (Number(this.base.price) > 0 && a >= Number(this.base.price)) return 'Bulk prices must be below the retail price.';
+            return b > a || c > b ? 'The price should fall as the quantity rises.' : '';
+        },
         init() { this.refresh(true) },
         get dept() { return this.departments.find(d => d.slug === this.deptSlug) },
         get sub() { return this.dept.subs.find(s => s.name === this.subName) ?? this.dept.subs[0] },
@@ -172,6 +197,7 @@ function productForm(config) {
                 if (f.required && !(Array.isArray(v) ? v.length : String(v ?? '').trim())) e[f.key] = f.type === 'chips' ? 'Choose at least one.' : f.type === 'select' ? 'Choose an option.' : 'Fill this in.';
                 else if (f.type === 'number' && v !== '' && !(Number(v) > 0)) e[f.key] = 'Enter a number above 0.';
             }
+            if (this.sellError()) e.sell = this.sellError();
             if (!this.mats.length) e.materials = 'Tick at least one.';
             this.errors = e;
             const bad = Object.keys(e)[0];

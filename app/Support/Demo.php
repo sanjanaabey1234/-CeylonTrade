@@ -72,14 +72,17 @@ class Demo
     {
         return [
             'account' => [
-                'Shopping' => [['My orders', '/account/orders', 'box'], ['Track CT-0001', '/account/orders/CT-0001', 'map'], ['Refund requests', '/account/refunds', 'undo'], ['My reviews', '/account/reviews', 'star']],
-                'Account' => [['Profile & addresses', '/account/profile', 'user'], ['Notifications & help', '/account/support', 'bell']],
+                'Overview' => [['Dashboard', '/account', 'home']],
+                'Retail' => [['Shopping cart', '/shop/cart', 'cart'], ['My orders', '/account/orders', 'box'], ['Track CT-0001', '/account/orders/CT-0001', 'map'], ['Refund requests', '/account/refunds', 'undo'], ['My reviews', '/account/reviews', 'star']],
+                'Wholesale' => [['Bulk cart', '/wholesale/cart', 'cart'], ['Wholesale orders', '/account/wholesale', 'building'], ['Quotations', '/account/rfqs', 'quote'], ['Business profile', '/account/business', 'shield']],
+                'Account' => [['Payments', '/account/payments', 'wallet'], ['Profile & addresses', '/account/profile', 'user'], ['Notifications & help', '/account/support', 'bell']],
             ],
             'maker' => [
                 'Overview' => [['Dashboard', '/maker', 'home']],
-                'Selling' => [['Orders', '/maker/orders', 'box'], ['Transport booking', '/maker/transport', 'truck'], ['Handover evidence', '/maker/handover', 'camera']],
-                'Catalogue' => [['Products & stock', '/maker/products', 'tag'], ['Add product', '/maker/products/create', 'plus'], ['Where it can ship', '/maker/eligibility', 'globe']],
-                'Money' => [['Earnings', '/maker/earnings', 'wallet'], ['Payout history', '/maker/payouts', 'receipt'], ['Disputes & refunds', '/maker/disputes', 'alert']],
+                'Retail' => [['Retail orders', '/maker/orders', 'box'], ['Transport booking', '/maker/transport', 'truck'], ['Handover evidence', '/maker/handover', 'camera']],
+                'Wholesale' => [['Wholesale orders', '/maker/wholesale', 'building'], ['Quotation requests', '/maker/rfqs', 'quote']],
+                'Catalogue' => [['Products & stock', '/maker/products', 'tag'], ['Retail & wholesale settings', '/maker/selling', 'cog'], ['Add product', '/maker/products/create', 'plus'], ['Where it can ship', '/maker/eligibility', 'globe']],
+                'Money' => [['Sales report', '/maker/reports', 'chart'], ['Earnings & commission', '/maker/earnings', 'wallet'], ['Payout history', '/maker/payouts', 'receipt'], ['Disputes & refunds', '/maker/disputes', 'alert']],
                 'Account' => [['Verification', '/maker/verification', 'shield'], ['Business profile', '/maker/profile', 'user'], ['Bank account', '/maker/bank', 'bank']],
             ],
             'agent' => [
@@ -93,9 +96,10 @@ class Demo
                 'Account' => [['Earnings', '/driver/earnings', 'wallet'], ['Service areas', '/driver/areas', 'map'], ['Bank details', '/driver/bank', 'bank'], ['Verification', '/driver/verification', 'shield']],
             ],
             'admin' => [
-                'Overview' => [['Dashboard', '/admin', 'home'], ['Order board', '/admin/orders', 'box'], ['CT-0001 detail', '/admin/orders/CT-0001', 'map']],
-                'Operations' => [['Verification queues', '/admin/verification', 'shield'], ['Refunds, disputes, chargebacks', '/admin/cases', 'alert']],
-                'Compliance' => [['Product approval', '/admin/products', 'tag'], ['Countries & eligibility', '/admin/eligibility', 'globe'], ['Fraud monitoring', '/admin/fraud', 'eye']],
+                'Overview' => [['Dashboard', '/admin', 'home'], ['Retail vs wholesale', '/admin/business-model', 'scale'], ['Retail orders', '/admin/orders', 'box'], ['CT-0001 detail', '/admin/orders/CT-0001', 'map']],
+                'Wholesale' => [['Wholesale orders', '/admin/wholesale', 'building'], ['Quotation requests', '/admin/rfqs', 'quote'], ['Business buyers', '/admin/buyers', 'user']],
+                'Operations' => [['Verification queues', '/admin/verification', 'shield'], ['Shipping & freight', '/admin/shipments', 'plane'], ['Refunds, disputes, chargebacks', '/admin/cases', 'alert']],
+                'Compliance' => [['Product approval', '/admin/products', 'tag'], ['Categories', '/admin/categories', 'list'], ['Countries & eligibility', '/admin/eligibility', 'globe'], ['Fraud monitoring', '/admin/fraud', 'eye']],
                 'Finance' => [['Payments & ledger', '/admin/ledger', 'book'], ['Settlements', '/admin/settlements', 'wallet'], ['Commission & fees', '/admin/commission', 'percent'], ['Tax', '/admin/tax', 'receipt'], ['Reports', '/admin/reports', 'chart']],
                 'Governance' => [['Audit log', '/admin/audit', 'list'], ['Risk register', '/admin/risks', 'flag'], ['Launch roadmap', '/admin/roadmap', 'route'], ['Configuration & support', '/admin/config', 'cog']],
             ],
@@ -273,6 +277,13 @@ class Demo
             [23, 'Delivery delays', 'M', 'L/M/L', 'Medium', 'Transit ranges; delay alerts', 'Operations', 'Designed but not implemented'],
             [24, 'Customer acquisition cost too high', 'H', 'H/L/L', 'Critical', 'Diaspora channels; referrals; larger baskets', 'Founder', 'Requires market testing'],
             [25, 'Working capital runs out', 'M', 'H/M/L', 'High', 'Two tranches; restricted customer float', 'Founder', 'Designed but not implemented'],
+            // Wholesale phase
+            [26, 'Wholesale buyer cancels after production starts', 'M', 'H/M/M', 'High', '30% deposit before production; verified buyers only; cancellation terms in the contract', 'Operations', 'Requires legal advice'],
+            [27, 'Bulk order fails quality inspection or is late', 'M', 'H/H/M', 'High', 'Capacity check, approved sample, progress photos, inspection before the balance is paid', 'Operations', 'Designed but not implemented'],
+            [28, 'Large orders exceed the card payment limit', 'H', 'M/M/L', 'High', 'Bank transfer for wholesale; confirm charges and limits with the bank', 'Finance', 'Requires bank confirmation'],
+            [29, 'Freight cost rises after a quotation', 'M', 'M/L/L', 'Medium', 'Quotation expiry date; freight re-quoted if production runs late', 'Operations', 'Designed but not implemented'],
+            [30, 'Branded goods exported without permission', 'M', 'H/M/H', 'High', 'Branded electronics by quotation only, with proof of permission', 'Compliance', 'Requires legal advice'],
+            [31, 'Wholesale work delays the retail launch', 'M', 'H/M/L', 'High', 'Wholesale stays switched off until Gate 3', 'Founder', 'Designed but not implemented'],
         ];
 
         $kpis = [
@@ -334,9 +345,9 @@ class Demo
             ['Phase 1', 'Validation and legal', 'Jan–Mar 2027', 'about $20k', ['Legal opinion on payment structure; UK VAT and customs advice', 'PayHere and Seylan approval; company, TIN and Customs registration', 'Interviews: 20 makers, 3 agents, 3 drivers; 6-week demand test'], 'Gate 1: written legal opinion, PayHere approval, test at ≤ $22 per customer and ≥ $60 per order', 'Complete'],
             ['Phase 2', 'MVP build', 'Apr–Aug 2027', 'about $28k', ['Catalogue, checkout with UK VAT line, ledger, maker and driver portals', 'Manual payouts and refunds; PDPA programme; penetration test', 'Onboard 30–50 makers; sign agent, Sri Lanka Post route, 3 drivers'], 'Launch 1 Sep 2027. Gate 2: 80 orders a month by November, damage ≤ 2%, payouts 100% accurate', 'Complete'],
             ['Phase 3', 'Live trading', 'Sep–Dec 2027', 'tranche 2', ['First orders, CT-0001 in week 1; weekly batches every Tuesday', 'Milestone engine, disputes, chargebacks, daily reconciliation', 'Sinhala and Tamil portals; courier tracking; second agent per route'], 'Gate 3: positive contribution per order for three months in a row', 'In progress'],
-            ['Phase 4', 'Expansion', '2028 onward', '—', ['Add one country at a time; duty-paid partner before US or EU', 'B2B and wholesale orders; paid trade services', 'Consider an offshore platform entity (Option C) at scale'], null, 'Not started'],
+            ['Phase 4', 'Expansion', '2028 onward', '—', ['Add one country at a time; duty-paid partner before US or EU', 'Open wholesale: buyer checks, minimum quantities, bulk prices, quotations, bank transfer, freight', 'Pilot with 5 suppliers and 5 known buyers before opening to everyone', 'Consider an offshore platform entity (Option C) at scale'], null, 'Not started'],
         ];
 
-        return compact('makers', 'products', 'orders', 'timeline', 'ledger', 'allocations', 'batch', 'makerEarnings', 'rates', 'risks', 'kpis', 'destinations', 'materials', 'audit', 'roadmap') + ['ct' => $ct0001, 'departments' => Catalog::departments()];
+        return compact('makers', 'products', 'orders', 'timeline', 'ledger', 'allocations', 'batch', 'makerEarnings', 'rates', 'risks', 'kpis', 'destinations', 'materials', 'audit', 'roadmap') + ['ct' => $ct0001, 'departments' => Catalog::departments(), 'rfqs' => TradeDemo::rfqs(), 'wholesale' => TradeDemo::orders()];
     }
 }

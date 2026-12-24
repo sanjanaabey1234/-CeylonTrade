@@ -31,6 +31,7 @@
                 <li class="flex justify-between"><a href="/admin/products" class="hover:underline">Product approval</a><x-badge tone="amber">2</x-badge></li>
                 <li class="flex justify-between"><a href="/admin/cases" class="hover:underline">Disputes & refunds</a><x-badge tone="red">1</x-badge></li>
                 <li class="flex justify-between"><a href="/admin/settlements" class="hover:underline">Settlement to approve</a><x-badge tone="blue">1</x-badge></li>
+                <li class="flex justify-between"><a href="/admin/buyers" class="hover:underline">Business buyers (preview)</a><x-badge tone="amber">2</x-badge></li>
             </ul>
         </x-card>
     </div>

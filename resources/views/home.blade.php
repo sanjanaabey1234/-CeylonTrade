@@ -5,12 +5,14 @@
         ['Customer', 'Responsive web · UK & Australia buyers', 'cart', 'bg-saffron-500', [
             ['Storefront home', '/shop'], ['All categories (27 departments)', '/shop/categories'], ['Category: Handmade & crafts', '/shop/category/handmade'], ['Category: Mobiles & tablets', '/shop/category/mobiles'], ['Catalogue & search', '/shop/catalogue'], ['Sellers & makers directory', '/shop/makers'], ['Product page (handmade)', '/shop/product/batik-wall-hanging'], ['Product page (electronics)', '/shop/product/nova-a55-smartphone'], ['Store page', '/shop/maker/colombo-mobile'], ['Maker page', '/shop/maker/kandy-batik'],
             ['Cart & destination check', '/shop/cart'], ['Checkout (tax line + duties notice)', '/shop/checkout'], ['PayHere hosted page', '/shop/pay'], ['Order confirmed', '/shop/confirmed'],
+            ['Wholesale: bulk prices', '/wholesale'], ['Wholesale: product page', '/shop/product/handloom-table-runner?buy=wholesale'], ['Wholesale: bulk cart', '/wholesale/cart'], ['Wholesale: request a quotation', '/wholesale/rfq'],
+            ['Customer dashboard', '/account'], ['Wholesale orders', '/account/wholesale'], ['Wholesale order WS-0001', '/account/wholesale/WS-0001'], ['Quotations', '/account/rfqs'], ['Answer quotation RFQ-0006', '/account/rfqs/RFQ-0006'], ['Business profile', '/account/business'], ['Payments', '/account/payments'],
             ['My orders', '/account/orders'], ['Tracking, confirm or dispute', '/account/orders/CT-0001'], ['Refund requests', '/account/refunds'], ['Reviews', '/account/reviews'],
             ['Profile & address book', '/account/profile'], ['Notifications & support', '/account/support'], ['Sign-up / login', '/login'],
         ]],
         ['Maker (supplier)', 'Mobile-first web app · Kandy Batik Studio', 'tag', 'bg-brand-600', [
             ['Dashboard', '/maker'], ['Registration & verification', '/maker/verification'], ['Business profile', '/maker/profile'], ['Bank account', '/maker/bank'],
-            ['Products & stock', '/maker/products'], ['Product editor', '/maker/products/create'], ['Where it can ship', '/maker/eligibility'], ['Orders', '/maker/orders'],
+            ['Products & stock', '/maker/products'], ['Product editor', '/maker/products/create'], ['Retail & wholesale settings', '/maker/selling'], ['Wholesale orders', '/maker/wholesale'], ['Wholesale order WS-0001', '/maker/wholesale/WS-0001'], ['Quotation requests', '/maker/rfqs'], ['Sales report', '/maker/reports'], ['Where it can ship', '/maker/eligibility'], ['Orders', '/maker/orders'],
             ['Order CT-0041: accept & pack', '/maker/orders/CT-0041'], ['Transport booking & approval', '/maker/transport'], ['Handover evidence', '/maker/handover'],
             ['Earnings', '/maker/earnings'], ['Payout history', '/maker/payouts'], ['Disputes & refunds', '/maker/disputes'],
         ]],
@@ -24,7 +26,7 @@
             ['Service areas & capacity', '/driver/areas'], ['Bank details', '/driver/bank'], ['Registration & verification', '/driver/verification'],
         ]],
         ['Admin', 'Operations · Compliance · Finance · Finance lead', 'shield', 'bg-stone-700', [
-            ['Dashboard & Gate 2 KPIs', '/admin'], ['Order board', '/admin/orders'], ['Order CT-0001 (status, ledger, evidence)', '/admin/orders/CT-0001'], ['Verification queues', '/admin/verification'],
+            ['Dashboard & Gate 2 KPIs', '/admin'], ['Retail vs wholesale', '/admin/business-model'], ['Wholesale orders', '/admin/wholesale'], ['Wholesale order WS-0001', '/admin/wholesale/WS-0001'], ['Quotation requests', '/admin/rfqs'], ['Business buyers', '/admin/buyers'], ['Categories', '/admin/categories'], ['Shipping & freight', '/admin/shipments'], ['Retail orders', '/admin/orders'], ['Order CT-0001 (status, ledger, evidence)', '/admin/orders/CT-0001'], ['Verification queues', '/admin/verification'],
             ['Product approval', '/admin/products'], ['Countries & eligibility', '/admin/eligibility'], ['Payments & ledger explorer', '/admin/ledger'], ['Settlements (weekly batch)', '/admin/settlements'],
             ['Refunds, disputes, chargebacks', '/admin/cases'], ['Commission & fees', '/admin/commission'], ['Tax (UK VAT, AU GST)', '/admin/tax'], ['Fraud monitoring', '/admin/fraud'],
             ['Reports', '/admin/reports'], ['Audit log', '/admin/audit'], ['Risk register (D12)', '/admin/risks'], ['Launch roadmap (D12)', '/admin/roadmap'], ['Configuration & support', '/admin/config'],

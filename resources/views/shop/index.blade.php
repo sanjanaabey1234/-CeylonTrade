@@ -72,6 +72,12 @@
         </div>
     </section>
 @endforeach
+<section class="mx-auto max-w-7xl px-4 pb-14">
+    <div class="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-brand-950 p-6 text-white md:p-8">
+        <div><h2 class="font-display text-2xl font-semibold">Buying for a business?</h2><p class="mt-1 text-sm text-brand-100">See bulk prices and request quotations. Preview: wholesale opens after retail.</p></div>
+        <x-btn variant="accent" href="/wholesale">See wholesale</x-btn>
+    </div>
+</section>
 <section class="bg-saffron-50">
     <div class="mx-auto max-w-7xl px-4 py-14 grid md:grid-cols-[1fr_1.2fr] gap-10 items-center">
         <x-art pattern="batik" class="aspect-[4/3] rounded-2xl" label="Kandy Batik Studio workshop"/>

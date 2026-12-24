@@ -2,13 +2,15 @@
 
 @php
     $m = $p['maker_data'];
+    $offer = \App\Support\Trade::offer($p);
+    $buy = $offer && request('buy') === 'wholesale' ? 'wholesale' : 'retail';
     $dep = $demo['departments'][$p['dept']];
     $related = collect($demo['products'])->filter(fn ($r, $s) => $s !== $p['slug'] && $r['dept'] === $p['dept'] && in_array($r['status'], ['Live', 'Coming soon']))
         ->sortBy(fn ($r) => $r['category'] === $p['category'] ? 0 : 1)->take(4);
 @endphp
 
 @section('content')
-<div class="mx-auto max-w-7xl px-4 py-10" x-data="{ qty: 1, shot: 0 }">
+<div class="mx-auto max-w-7xl px-4 py-10" x-data="{ qty: 1, shot: 0, buy: '{{ $buy }}' }">
     <nav class="text-xs text-stone-500"><a href="/shop" class="hover:underline">Home</a> / <a href="/shop/category/{{ $p['dept'] }}" class="hover:underline">{{ $dep['name'] }}</a> / <a href="/shop/category/{{ $p['dept'] }}?c={{ urlencode($p['category']) }}" class="hover:underline">{{ $p['category'] }}</a> / <span class="text-stone-700">{{ $p['name'] }}</span></nav>
     <div class="mt-6 grid gap-10 lg:grid-cols-2">
         <div>
@@ -23,6 +25,14 @@
             <a href="/shop/maker/{{ $p['maker'] }}" class="text-sm font-medium text-brand-700 hover:underline">{{ $m['name'] }} · {{ $m['district'] }}</a>
             <h1 class="mt-1 font-display text-3xl md:text-4xl font-semibold text-stone-900">{{ $p['name'] }}</h1>
             <p class="mt-2 text-sm text-stone-500">★ {{ $m['rating'] }} · {{ $m['reviews'] }} verified-purchase reviews</p>
+            @if ($offer)
+            <div class="mt-5 grid max-w-sm grid-cols-2 gap-1 rounded-lg bg-stone-100 p-1 text-sm">
+                <button type="button" @click="buy = 'retail'" :aria-pressed="buy === 'retail'" class="rounded-md py-2" :class="buy === 'retail' ? 'bg-white shadow font-semibold' : 'text-stone-600'">Retail · from 1</button>
+                <button type="button" @click="buy = 'wholesale'" :aria-pressed="buy === 'wholesale'" class="rounded-md py-2" :class="buy === 'wholesale' ? 'bg-white shadow font-semibold' : 'text-stone-600'">Wholesale · from {{ $offer['moq'] }}</button>
+            </div>
+            <div x-show="buy === 'wholesale'" @if ($buy === 'retail') x-cloak @endif>@include('partials.product-wholesale')</div>
+            @endif
+            <div x-show="buy === 'retail'" @if ($buy === 'wholesale') x-cloak @endif>
             <p class="mt-5 text-3xl font-semibold tnum">{{ usd($p['price']) }}</p>
             <p class="text-xs text-stone-500">Shipping and any destination tax are added at checkout.</p>
 
@@ -54,6 +64,7 @@
             </div>
             <p class="mt-2 text-xs text-stone-500">{{ $p['stock'] }} in stock · {{ $p['dept'] === 'handmade' ? 'handmade, small variations are normal' : 'sealed, with the manufacturer’s warranty where stated' }}</p>
             @endif
+            </div>
 
             <div class="mt-8 space-y-4 text-sm">
                 <p class="text-stone-700">{{ $p['desc'] }}</p>

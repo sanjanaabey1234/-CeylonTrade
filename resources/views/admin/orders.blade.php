@@ -1,7 +1,7 @@
 @extends('layouts.portal', ['portal' => 'admin', 'title' => 'Order board'])
 
 @section('content')
-<x-page-header title="Order board" subtitle="All orders by status (D8 order states). Click an order for its timeline, money and evidence."/>
+<x-page-header title="Retail orders" subtitle="All retail orders by status (D8 order states). Click an order for its timeline, money and evidence."/>
 <div x-data="{ q: '', f: 'All' }">
     <div class="mb-4 flex flex-wrap gap-2">
         <input x-model="q" placeholder="Search order, customer or maker" class="w-72 rounded-lg border-0 py-2 px-3 text-sm ring-1 ring-stone-300">

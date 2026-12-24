@@ -7,8 +7,8 @@
 @section('content')
 <div class="mx-auto max-w-6xl px-4 py-10" x-data="{ svc: 'air', removed: true,
         ship() { return this.dest === 'GB' ? (this.svc === 'air' ? 30 : 58) : (this.svc === 'air' ? 20 : 49) } }">
-    <h1 class="font-display text-3xl font-semibold">Your cart</h1>
-    <div class="mt-8 grid gap-8 lg:grid-cols-[1fr_360px]">
+    @include('partials.cart-tabs', ['on' => 'retail'])
+    <div class="grid gap-8 lg:grid-cols-[1fr_360px]">
         <div class="space-y-5">
             <div x-show="removed" class="flex items-start gap-3 rounded-xl bg-amber-50 p-4 text-sm text-amber-900 ring-1 ring-amber-200">
                 <x-icon name="alert" class="h-5 w-5 shrink-0"/>

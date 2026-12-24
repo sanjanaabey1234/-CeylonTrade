@@ -21,7 +21,15 @@
         </x-card>
     </div>
 </section>
-<div class="mx-auto max-w-6xl px-4 py-14 grid md:grid-cols-2 gap-8">
+<div class="mx-auto max-w-6xl px-4 pt-14 grid md:grid-cols-2 gap-8">
+    <x-card title="Sell retail" subtitle="Open first">
+        <p class="text-sm text-stone-700">Sell single items to customers abroad from your stock. 18% commission. We collect, export and pay you every week.</p>
+    </x-card>
+    <x-card title="Sell wholesale" subtitle="Opens after retail">
+        <p class="text-sm text-stone-700">Set a minimum quantity and lower bulk prices, or answer quotation requests. You start work after the buyer pays a 30% deposit. Use the same products and the same account.</p>
+    </x-card>
+</div>
+<div class="mx-auto max-w-6xl px-4 py-8 grid md:grid-cols-2 gap-8">
     <x-card title="Supply Agreement: key terms (D7)">
         <ul class="space-y-2 text-sm list-disc pl-5 text-stone-700">
             <li>You sell each ordered item to [Company] (Pvt) Ltd at the listed price less 18% commission. Rates are never backdated.</li>

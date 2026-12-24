@@ -21,9 +21,16 @@
             },
         };
     </script>
+    <script>
+        // Prototype storage: bulk cart and quotation requests live in this browser only.
+        function readStore(key) {
+            try { const v = JSON.parse(localStorage.getItem(key)); return Array.isArray(v) ? v : []; } catch { return []; }
+        }
+    </script>
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
     <style>
         [x-cloak] { display: none !important; }
+        @media (min-width: 1024px) { nav[x-cloak] { display: block !important; } }
         .tnum { font-variant-numeric: tabular-nums; }
         .scroll-thin::-webkit-scrollbar { height: 6px; width: 6px; }
         .scroll-thin::-webkit-scrollbar-thumb { background: #d6d3d1; border-radius: 9999px; }

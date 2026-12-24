@@ -1,7 +1,7 @@
 @extends('layouts.portal', ['portal' => 'maker', 'title' => 'Orders'])
 
 @section('content')
-<x-page-header title="Orders" subtitle="You see the destination city and items, never the customer’s full address or payment details."/>
+<x-page-header title="Retail orders" subtitle="You see the destination city and items, never the customer’s full address or payment details."/>
 <x-card :pad="false">
     <x-table :head="['Order', 'Placed', 'Ships to', '>Your price', 'Status', 'Next step']">
         @foreach (collect($demo['orders'])->where('maker', 'Kandy Batik Studio')->concat([['no' => 'CT-0009', 'placed' => '15 Sep 2027', 'city' => 'London', 'country' => 'GB', 'product' => 42.00, 'status' => 'Completed', 'next' => 'Paid 5 Oct']]) as $o)

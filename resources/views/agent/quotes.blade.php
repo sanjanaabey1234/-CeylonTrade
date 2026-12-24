@@ -13,5 +13,15 @@
             <p class="mt-2 text-xs text-amber-700">Answer within 24 h or the customer is told the item can’t ship.</p>
         </x-card>
     @endforeach
+    <x-card title="Wholesale freight (preview)" subtitle="Quote air or sea freight from Colombo to the buyer, with import VAT and duty left out.">
+        @foreach (collect($demo['rfqs'])->where('status', 'Awaiting supplier') as $r)
+            @php $rp = $demo['products'][$r['product']]; @endphp
+            <div class="flex flex-wrap items-center gap-4 border-b border-stone-100 py-3 last:border-0" x-data="{ p: '' }">
+                <div class="min-w-[240px] flex-1"><p class="font-medium">{{ $r['qty'] }} × {{ $rp['name'] }} → {{ $r['country'] }}</p><p class="text-xs text-stone-500">{{ $r['no'] }} · {{ $r['freight'] }} freight · about {{ number_format($r['qty'] * $rp['weight'] / 1000) }} kg packed</p></div>
+                <input type="number" min="1" x-model="p" placeholder="USD" aria-label="Freight price for {{ $r['no'] }}" class="w-36 rounded-lg border-0 py-2 px-3 text-sm ring-1 ring-stone-300">
+                <x-btn x-bind:disabled="!(p > 0)" @click="$dispatch('toast', 'Freight added to {{ $r['no'] }}')">Send freight price</x-btn>
+            </div>
+        @endforeach
+    </x-card>
 </div>
 @endsection

@@ -22,6 +22,7 @@
     <div class="space-y-4">
         <x-card title="To do">
             <ul class="space-y-3 text-sm">
+                <li class="flex gap-2"><x-icon name="tag" class="h-4 w-4 text-amber-600 mt-0.5"/> <span>1 wholesale quotation to answer (preview). <a href="/maker/rfqs" class="underline text-brand-700">Open</a></span></li>
                 <li class="flex gap-2"><x-icon name="tag" class="h-4 w-4 text-amber-600 mt-0.5"/> Batik scarf stock is low (5). <a href="/maker/products" class="underline text-brand-700">Update</a></li>
                 <li class="flex gap-2"><x-icon name="camera" class="h-4 w-4 text-brand-600 mt-0.5"/> Add a workshop photo to your profile</li>
                 <li class="flex gap-2"><x-icon name="file" class="h-4 w-4 text-brand-600 mt-0.5"/> Commission is 18% from 1 Sep 2027 (not backdated)</li>

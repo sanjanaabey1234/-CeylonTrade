@@ -12,7 +12,7 @@ RUN composer install --no-dev --no-interaction --no-progress --prefer-dist --no-
 COPY . .
 COPY Caddyfile /etc/frankenphp/Caddyfile
 
-# APP_KEY and APP_URL are set in the Vercel project settings, never here.
+# Set APP_KEY in the Vercel project settings, never here.
 ENV PORT=80 \
     APP_ENV=production \
     APP_DEBUG=false \
@@ -29,4 +29,6 @@ RUN mkdir -p storage/framework/cache/data storage/framework/sessions storage/fra
 
 USER www-data
 
-CMD ["frankenphp", "run", "--config", "/etc/frankenphp/Caddyfile"]
+# Without APP_KEY every page returns a 500, so fall back to a random key per container.
+# Set a permanent APP_KEY before adding logins or forms: sessions break when the key changes.
+CMD ["sh", "-c", "export APP_KEY=\"${APP_KEY:-base64:$(head -c 32 /dev/urandom | base64)}\"; exec frankenphp run --config /etc/frankenphp/Caddyfile"]

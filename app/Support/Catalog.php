@@ -27,11 +27,11 @@ class Catalog
     /** Mega-menu groups: name => department slugs, in display order. */
     public const GROUPS = [
         'Handmade in Sri Lanka' => ['handmade'],
-        'Electronics & tech' => ['mobiles', 'computers', 'electronics', 'appliances', 'gaming'],
         'Fashion' => ['womens-fashion', 'mens-fashion', 'kids-fashion', 'shoes', 'bags-travel', 'watches-jewellery'],
         'Home & garden' => ['home-living', 'furniture', 'kitchen', 'tools', 'garden'],
         'Everyday essentials' => ['grocery', 'beauty', 'health', 'baby', 'pets'],
         'Hobbies, sports & auto' => ['toys', 'sports', 'books', 'music', 'automotive'],
+        'Electronics & tech' => ['mobiles', 'computers', 'electronics', 'appliances', 'gaming'],
     ];
 
     /**
@@ -45,12 +45,6 @@ class Catalog
 
         $all = [
             'handmade' => $d('Handmade & crafts', 'batik', 'Batik, handloom, brass, lace, pottery and weaving from verified village workshops.', $open(['Batik & handloom', 'Beeralu lace', 'Brass & metalwork', 'Pottery & clay', 'Baskets & weaving', 'Coconut & coir crafts', 'Handmade jewellery', 'Leather crafts', 'Handmade bags & hats', 'Handmade clothing', 'Eco paper & cards', 'Art & paintings', 'Festive crafts', 'Handmade toys & baby', 'Handmade gift sets'], ['Woodcraft & masks' => 'timber'])),
-
-            'mobiles' => $d('Mobiles & tablets', 'phone', 'Smartphones, tablets and every accessory to keep them charged and protected.', $open(['Smartphones', 'Tablets', 'Feature phones', 'Cases & covers', 'Chargers & cables', 'Screen protectors'], ['Power banks' => 'dg'])),
-            'computers' => $d('Computers & laptops', 'laptop', 'Laptops, desktops, monitors, storage, networking and printers.', $open(['Laptops', 'Desktops & all-in-ones', 'Monitors', 'Keyboards & mice', 'Storage & memory', 'Networking', 'Printers & ink'])),
-            'electronics' => $d('TV, audio & cameras', 'tv', 'Smart TVs, headphones, speakers, cameras, wearables and smart home.', $open(['Televisions', 'Headphones & earbuds', 'Speakers & soundbars', 'Cameras', 'Wearables', 'Smart home'])),
-            'appliances' => $d('Home appliances', 'fridge', 'Fridges, washers, air conditioners, fans and small kitchen appliances.', $open(['Refrigerators', 'Washing machines', 'Air conditioners & fans', 'Kitchen appliances', 'Vacuum cleaners', 'Irons & garment care', 'Water purifiers'])),
-            'gaming' => $d('Gaming', 'gamepad', 'Consoles, games, controllers, headsets and gaming chairs.', $open(['Consoles', 'Video games', 'Controllers & accessories', 'Gaming chairs', 'PC gaming gear'])),
 
             'womens-fashion' => $d('Women’s fashion', 'dress', 'Dresses, tops, sarees, denim, nightwear and activewear.', $open(['Dresses', 'Tops & blouses', 'Sarees & ethnic wear', 'Jeans & trousers', 'Nightwear & lingerie', 'Activewear'])),
             'mens-fashion' => $d('Men’s fashion', 'shirt', 'T-shirts, office shirts, trousers, national wear and jackets.', $open(['T-shirts & polos', 'Shirts', 'Trousers & jeans', 'Sarongs & national wear', 'Innerwear & socks', 'Jackets & blazers'])),
@@ -76,6 +70,12 @@ class Catalog
             'books' => $d('Books & stationery', 'book', 'Fiction, non-fiction, children’s books, school, office and art supplies.', $open(['Fiction', 'Non-fiction', 'Children’s books', 'School supplies', 'Office supplies', 'Art supplies'])),
             'music' => $d('Musical instruments', 'guitar', 'Guitars, keyboards, drums, microphones and accessories.', $open(['Guitars', 'Keyboards & pianos', 'Drums & percussion', 'Studio & recording', 'Instrument accessories'])),
             'automotive' => $d('Automotive & motorbike', 'car', 'Car accessories and electronics, car care, helmets and parts.', $open(['Car accessories', 'Car electronics', 'Car care', 'Motorbike & helmets', 'Tyres & parts'], ['Car batteries' => 'dg'])),
+
+            'mobiles' => $d('Mobiles & tablets', 'phone', 'Smartphones, tablets and every accessory to keep them charged and protected.', $open(['Smartphones', 'Tablets', 'Feature phones', 'Cases & covers', 'Chargers & cables', 'Screen protectors'], ['Power banks' => 'dg'])),
+            'computers' => $d('Computers & laptops', 'laptop', 'Laptops, desktops, monitors, storage, networking and printers.', $open(['Laptops', 'Desktops & all-in-ones', 'Monitors', 'Keyboards & mice', 'Storage & memory', 'Networking', 'Printers & ink'])),
+            'electronics' => $d('TV, audio & cameras', 'tv', 'Smart TVs, headphones, speakers, cameras, wearables and smart home.', $open(['Televisions', 'Headphones & earbuds', 'Speakers & soundbars', 'Cameras', 'Wearables', 'Smart home'])),
+            'appliances' => $d('Home appliances', 'fridge', 'Fridges, washers, air conditioners, fans and small kitchen appliances.', $open(['Refrigerators', 'Washing machines', 'Air conditioners & fans', 'Kitchen appliances', 'Vacuum cleaners', 'Irons & garment care', 'Water purifiers'])),
+            'gaming' => $d('Gaming', 'gamepad', 'Consoles, games, controllers, headsets and gaming chairs.', $open(['Consoles', 'Video games', 'Controllers & accessories', 'Gaming chairs', 'PC gaming gear'])),
         ];
 
         foreach (self::GROUPS as $group => $slugs) {

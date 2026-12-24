@@ -153,7 +153,11 @@ class Demo
             'kolam-mask' => ['name' => 'Carved kolam mask', 'maker' => 'pilimathalawa-brass', 'category' => 'Wood carving', 'price' => 55.00, 'weight' => 400, 'dims' => '30 cm', 'materials' => ['Kaduru wood'], 'stock' => 1, 'status' => 'Blocked', 'pattern' => 'wood', 'ships' => ['GB' => false, 'AU' => false],
                 'desc' => 'Blocked at listing: timber items need a Forest Department export permit and are excluded at launch (D1, D6).'],
         ];
-        $products = Catalog::products($products);
+        $products = Catalog::withPhotos(Catalog::products($products));
+        foreach ($makers as $slug => $m) {
+            $makers[$slug]['photos'] = array_slice(array_values(array_filter(array_column(array_filter($products, fn ($p) => $p['maker'] === $slug), 'photo'))), 0, 4);
+            $makers[$slug]['photo'] = $makers[$slug]['photos'][0] ?? null;
+        }
 
         // Order CT-0001, the reference order (D1–D12)
         $ct0001 = [

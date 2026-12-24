@@ -7,13 +7,19 @@
 
 @section('content')
 <section class="bg-brand-950 text-white">
-    <div class="mx-auto max-w-7xl px-4 py-14">
+    <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 md:grid-cols-[1.2fr_1fr]"><div>
         <p class="text-sm font-semibold text-saffron-300">For shops, importers, hotels and corporate buyers</p>
         <h1 class="mt-2 max-w-2xl font-display text-4xl font-semibold md:text-5xl">Buy from Sri Lanka in bulk.</h1>
         <p class="mt-4 max-w-xl text-brand-100">Lower prices as quantity goes up, or ask for a quotation. We inspect the goods in Colombo and handle export.</p>
         <div class="mt-6 flex flex-wrap gap-3">
             <x-btn variant="accent" size="lg" href="/wholesale/rfq">Request a quotation</x-btn>
             <a href="/account/business" class="inline-flex items-center rounded-lg px-5 py-3 font-medium ring-1 ring-white/30 hover:bg-white/10">Verify your business</a>
+        </div>
+        </div>
+        <div class="hidden grid-cols-3 items-end gap-3 md:grid">
+            @foreach ([['handmade', 'Baskets & weaving', 1], ['grocery', 'Tea & coffee', 1], ['handmade', 'Batik & handloom', 3]] as [$ds, $sub, $n])
+                <x-art :photo="\App\Support\ProductPhotos::path($ds, $sub, $n)" :eager="true" class="arch aspect-[3/5] {{ $loop->index === 1 ? 'mb-8' : '' }}"/>
+            @endforeach
         </div>
     </div>
 </section>
@@ -38,7 +44,7 @@
             @foreach ($offers as $slug => $p)
                 @php $of = $p['offer']; @endphp
                 <a x-show="dept === '{{ $p['dept'] }}'" @if ($p['dept'] !== 'handmade') x-cloak @endif href="/shop/product/{{ $slug }}?buy=wholesale" class="group block">
-                    <x-art :pattern="$p['pattern']" class="aspect-[4/3] rounded-xl ring-1 ring-stone-200 group-hover:ring-brand-400"/>
+                    <x-art :pattern="$p['pattern']" :photo="$p['photo'] ?? null" class="aspect-square rounded-2xl ring-1 ring-stone-200 group-hover:ring-brand-400"/>
                     <p class="mt-2.5 text-sm font-medium leading-snug group-hover:text-brand-800">{{ $p['name'] }}</p>
                     <p class="text-xs text-stone-500">{{ $demo['makers'][$p['maker']]['name'] }}</p>
                     @if ($of['mode'] === 'open')

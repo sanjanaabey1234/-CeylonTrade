@@ -15,7 +15,7 @@
             @php $items = $o['no'] === 'CT-0001' ? $demo['ct']['items'] : [[$o['no'] === 'CT-0040' ? 'brass-oil-lamp' : 'batik-silk-scarf', 1, $o['product']]]; @endphp
             @foreach ($items as [$slug, $q, $price])
                 @php $p = $demo['products'][$slug]; @endphp
-                <div class="flex items-center gap-4 py-2"><x-art :pattern="$p['pattern']" class="h-16 w-16 rounded-lg"/><div class="flex-1"><p class="font-medium">{{ $p['name'] }}</p><p class="text-xs text-stone-500">Qty {{ $q }} · {{ $p['weight'] }} g · {{ $p['dims'] }}</p></div><p class="tnum">{{ usd($price) }}</p></div>
+                <div class="flex items-center gap-4 py-2"><x-art :pattern="$p['pattern']" :photo="$p['photo'] ?? null" class="h-16 w-16 rounded-lg"/><div class="flex-1"><p class="font-medium">{{ $p['name'] }}</p><p class="text-xs text-stone-500">Qty {{ $q }} · {{ $p['weight'] }} g · {{ $p['dims'] }}</p></div><p class="tnum">{{ usd($price) }}</p></div>
             @endforeach
         </x-card>
 

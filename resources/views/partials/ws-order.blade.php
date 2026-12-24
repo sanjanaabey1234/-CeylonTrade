@@ -25,7 +25,7 @@
     </x-card>
     <div class="space-y-6">
         <x-card title="Order">
-            <div class="flex gap-3"><x-art :pattern="$p['pattern']" class="h-14 w-14 shrink-0 rounded-lg"/><div class="text-sm"><p class="font-medium">{{ $p['name'] }}</p><p class="text-stone-500 tnum">{{ number_format($o['qty']) }} × {{ usd($o['unit']) }}</p></div></div>
+            <div class="flex gap-3"><x-art :pattern="$p['pattern']" :photo="$p['photo'] ?? null" class="h-14 w-14 shrink-0 rounded-lg"/><div class="text-sm"><p class="font-medium">{{ $p['name'] }}</p><p class="text-stone-500 tnum">{{ number_format($o['qty']) }} × {{ usd($o['unit']) }}</p></div></div>
             <dl class="mt-4 space-y-1.5 border-t border-stone-100 pt-4 text-sm">
                 @if ($role === 'maker')
                     <div class="flex justify-between"><dt>Agreed product value</dt><dd class="tnum">{{ usd($s['product']) }}</dd></div>

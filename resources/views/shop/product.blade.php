@@ -6,7 +6,7 @@
     $buy = $offer && request('buy') === 'wholesale' ? 'wholesale' : 'retail';
     $dep = $demo['departments'][$p['dept']];
     $related = collect($demo['products'])->filter(fn ($r, $s) => $s !== $p['slug'] && $r['dept'] === $p['dept'] && in_array($r['status'], ['Live', 'Coming soon']))
-        ->sortBy(fn ($r) => $r['category'] === $p['category'] ? 0 : 1)->take(4);
+        ->sortBy(fn ($r) => ($r['photo'] ? 0 : 2) + ($r['category'] === $p['category'] ? 0 : 1))->take(4);
 @endphp
 
 @section('content')
@@ -14,16 +14,21 @@
     <nav class="text-xs text-stone-500"><a href="/shop" class="hover:underline">Home</a> / <a href="/shop/category/{{ $p['dept'] }}" class="hover:underline">{{ $dep['name'] }}</a> / <a href="/shop/category/{{ $p['dept'] }}?c={{ urlencode($p['category']) }}" class="hover:underline">{{ $p['category'] }}</a> / <span class="text-stone-700">{{ $p['name'] }}</span></nav>
     <div class="mt-6 grid gap-10 lg:grid-cols-2">
         <div>
-            <x-art :pattern="$p['pattern']" class="aspect-square rounded-2xl ring-1 ring-stone-200"/>
-            <div class="mt-3 grid grid-cols-4 gap-3">
-                @foreach (['Front', 'Detail', 'In a room', 'Packed'] as $k => $l)
-                    <x-art :pattern="$p['pattern']" :label="$l" class="aspect-square rounded-lg ring-1 cursor-pointer {{ $k === 0 ? 'ring-brand-600 ring-2' : 'ring-stone-200' }}"/>
-                @endforeach
+            @if ($p['photo'])
+            <div class="lg:sticky lg:top-36" x-data="{ x: 50, y: 50, on: false }">
+                <div class="aspect-square overflow-hidden rounded-3xl bg-white ring-1 ring-stone-200" :class="on ? 'cursor-zoom-out' : 'cursor-zoom-in'" @click="on = !on" @mouseleave="on = false" @mousemove="x = $event.offsetX / $el.clientWidth * 100; y = $event.offsetY / $el.clientHeight * 100">
+                    <img src="{{ $p['photo'] }}" alt="{{ $p['name'] }}" width="640" height="640" fetchpriority="high" class="pointer-events-none h-full w-full object-cover transition-transform duration-300" :style="on && `transform: scale(2); transform-origin: ${x}% ${y}%`">
+                </div>
+                <p class="mt-2 text-xs text-stone-500">Example photo. Click it to zoom in.</p>
             </div>
+            @else
+            <x-art :pattern="$p['pattern']" class="aspect-square rounded-3xl ring-1 ring-stone-200"/>
+            <p class="mt-2 text-xs text-stone-500">This is a drawing. A real photo will be added before the product goes on sale.</p>
+            @endif
         </div>
         <div>
             <a href="/shop/maker/{{ $p['maker'] }}" class="text-sm font-medium text-brand-700 hover:underline">{{ $m['name'] }} · {{ $m['district'] }}</a>
-            <h1 class="mt-1 font-display text-3xl md:text-4xl font-semibold text-stone-900">{{ $p['name'] }}</h1>
+            <h1 class="mt-1 font-display text-4xl font-semibold text-brand-950 md:text-5xl">{{ $p['name'] }}</h1>
             <p class="mt-2 text-sm text-stone-500">★ {{ $m['rating'] }} · {{ $m['reviews'] }} verified-purchase reviews</p>
             @if ($offer)
             <div class="mt-5 grid max-w-sm grid-cols-2 gap-1 rounded-lg bg-stone-100 p-1 text-sm">
@@ -73,7 +78,7 @@
                     <dt class="text-stone-500">Size</dt><dd>{{ $p['dims'] }}</dd>
                     <dt class="text-stone-500">Packed weight</dt><dd>{{ number_format($p['weight']) }} g</dd>
                     <dt class="text-stone-500">Origin</dt><dd>{{ $m['district'] }}, Sri Lanka</dd>
-                    <dt class="text-stone-500">Seller</dt><dd>[Company] (Pvt) Ltd, made by {{ $m['name'] }}</dd>
+                    <dt class="text-stone-500">Seller</dt><dd>[Company] (Pvt) Ltd, {{ $m['type'] === 'Store' ? 'supplied' : 'made' }} by {{ $m['name'] }}</dd>
                 </dl>
                 <div class="rounded-xl bg-saffron-50 p-4">
                     <p class="font-semibold text-saffron-900">{{ $m['type'] === 'Store' ? 'About the seller' : 'The maker’s story' }}</p>

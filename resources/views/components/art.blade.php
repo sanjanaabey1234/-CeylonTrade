@@ -1,4 +1,12 @@
-@props(['pattern' => 'batik', 'label' => null])
+@props(['pattern' => 'batik', 'label' => null, 'photo' => null, 'alt' => '', 'eager' => false])
+@if ($photo)
+@php $src = preg_match('/(^|\s)h-(5|6|8|10|12|14|16|20)(\s|$)/', $attributes->get('class', '')) ? \App\Support\ProductPhotos::small($photo) : $photo; @endphp
+<div {{ $attributes->merge(['class' => 'relative overflow-hidden bg-white']) }}>
+    <img src="{{ $src }}" alt="{{ $alt }}" width="640" height="640" @if ($eager) fetchpriority="high" @else loading="lazy" @endif decoding="async" class="photo absolute inset-0 h-full w-full object-cover">
+    @if ($label)<span class="absolute bottom-2 left-2 rounded-md bg-black/60 px-2 py-1 text-[11px] font-medium text-white">{{ $label }}</span>@endif
+    {{ $slot }}
+</div>
+@else
 @php
     $id = 'p'.substr(md5($pattern.uniqid('', true)), 0, 8);
     // Product-photo stand-ins for general goods: a tinted backdrop with a large line icon.
@@ -125,4 +133,5 @@
     @if ($label)<span class="absolute bottom-2 left-2 rounded bg-black/50 px-1.5 py-0.5 text-[10px] font-medium text-white">{{ $label }}</span>@endif
     {{ $slot }}
 </div>
+@endif
 @endif

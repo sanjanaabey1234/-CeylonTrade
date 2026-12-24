@@ -37,7 +37,7 @@
         <x-card title="Items">
             @foreach ($ct ? $demo['ct']['items'] : [] as [$slug, $q, $price])
                 @php $p = $demo['products'][$slug]; @endphp
-                <div class="flex items-center gap-3 py-2"><x-art :pattern="$p['pattern']" class="h-12 w-12 rounded-md"/><p class="flex-1 text-sm">{{ $p['name'] }}</p><p class="tnum text-sm">{{ usd($price) }}</p></div>
+                <div class="flex items-center gap-3 py-2"><x-art :pattern="$p['pattern']" :photo="$p['photo'] ?? null" class="h-12 w-12 rounded-md"/><p class="flex-1 text-sm">{{ $p['name'] }}</p><p class="tnum text-sm">{{ usd($price) }}</p></div>
             @endforeach
             <dl class="mt-3 border-t pt-3 text-sm space-y-1">
                 <div class="flex justify-between"><dt>Products</dt><dd class="tnum">{{ usd($o['product']) }}</dd></div>

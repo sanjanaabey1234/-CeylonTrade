@@ -14,6 +14,6 @@
         </div>
         <x-btn class="mt-5" @click="$dispatch('toast', 'Profile sent for review')">Save</x-btn>
     </x-card>
-    <x-art :pattern="$m['pattern']" class="aspect-square rounded-xl" label="Cover photo"/>
+    <x-art :pattern="$m['pattern']" :photo="$m['photo'] ?? null" class="aspect-square rounded-xl" label="Cover photo"/>
 </div>
 @endsection

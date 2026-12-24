@@ -1,0 +1,588 @@
+# photo number|name|price USD|packed grams|size|materials|description
+@handmade|Batik & handloom
+2|Handloom scarf|24|160|180 × 45 cm|Silk, Cotton|A light scarf in green, violet and red, woven on a pit loom with a contrast border.
+3|Handwoven cushion cover|18|180|40 × 40 cm|Cotton|Bright patchwork stripes woven by hand, with a hidden zip.
+@handmade|Beeralu lace
+1|Beeralu lace table runner|38|220|150 × 40 cm|Cotton thread, Cotton|Bobbin-lace panels set into a natural cotton runner.
+2|Beeralu lace cushion covers|29|300|45 × 45 cm|Cotton thread, Cotton|White beeralu lace over plain cotton covers.
+3|Beeralu lace shawl|46|260|170 × 50 cm|Cotton thread|An open-pattern cream shawl with a long knotted fringe.
+@handmade|Brass & metalwork
+3|Hammered copper bowls|42|700|18 cm diameter|Copper|A hand-beaten copper bowl with a warm, dimpled finish.
+@handmade|Pottery & clay
+3|Ceramic mug|17|420|350 ml|Stoneware, Lead-free glaze|A speckled blue mug, thrown and glazed by hand.
+@handmade|Baskets & weaving
+2|Woven placemats|22|420|35 cm diameter|Water hyacinth fibre|Round braided mats that protect the table and wipe clean.
+3|Wicker hamper|44|1300|40 × 28 × 25 cm|Wicker cane|A lidded picnic hamper with a strong curved handle.
+@handmade|Coconut & coir crafts
+1|Coconut shell bowl|11|180|13 cm diameter|Coconut shell, Coconut oil finish|A polished natural shell bowl for salads, snacks and rice.
+3|Coconut shell spoon|9|90|28 cm|Coconut shell, Coconut wood|A traditional serving spoon with a smooth shell head.
+@handmade|Handmade jewellery
+1|Beaded earrings|16|40|5 cm drop|Glass beads, Gold-plated hooks|Teardrops filled with tiny multicolour beads.
+2|Wire-wrapped pendant|27|50|4 cm|Copper wire, Polished stone|A pale blue stone framed by hand in twisted copper wire.
+3|Macramé bracelets|12|40|Adjustable|Waxed cotton cord, Stone beads|Knotted cord bracelets with stone beads and a sliding close.
+@handmade|Leather crafts
+1|Leather notebook cover|29|320|A5|Cattle leather, Recycled paper|A soft brown cover with an elastic close and refillable pages.
+2|Leather keyring|9|40|9 cm|Cattle leather, Steel ring|A stitched leather drop that softens with use.
+3|Leather belt|31|280|85–110 cm|Cattle leather, Brass buckle|A tan belt cut from one strip, with a solid buckle.
+@handmade|Handmade bags & hats
+1|Crochet tote|34|350|38 × 36 cm|Cotton yarn|Colourful granny squares joined into a roomy shoulder bag.
+3|Handloom shoulder bag|26|280|36 × 34 cm|Cotton|Striped orange and pink handloom with a wide strap and front pocket.
+@handmade|Handmade clothing
+1|Batik dress|48|320|S–XL|Cotton, Wax-resist dyes|A long halter dress in black and amber batik.
+2|Crochet cardigan|58|600|S–L|Cotton yarn|An open cardigan made from bright crochet squares.
+3|Embroidered tunic|39|280|S–XL|Cotton|A soft pink tunic with hand embroidery at the neck.
+@handmade|Eco paper & cards
+2|Seed paper greeting card|5|30|A6|Handmade paper|A flower-painted card on textured handmade paper.
+3|Handmade envelope|4|25|C6|Recycled cotton paper|A deckle-edged envelope for invitations and letters.
+@handmade|Art & paintings
+1|Village landscape painting|85|900|60 × 45 cm|Canvas, Acrylic paint|A rural house, trees and a wide evening sky, painted by hand.
+3|Botanical print|28|400|40 × 30 cm|Art paper|A single monstera leaf print, ready to frame.
+@handmade|Festive crafts
+2|Christmas ornaments|14|80|10 cm, pair|Felt, Cotton thread|Red and green felt trees stitched with snowflakes.
+3|Christmas wreath|36|900|40 cm diameter|Artificial foliage, Wire frame|A full door wreath with berries, cones and baubles.
+@handmade|Handmade toys & baby
+1|Crochet elephant|23|200|20 cm|Cotton yarn, Polyester filling|A soft grey elephant with pink ears, crocheted in the round.
+2|Fabric doll|25|260|35 cm|Cotton, Polyester filling|A rag doll in a blue floral dress and apron.
+3|Bunny rattles|15|90|18 cm|Cotton, Polyester filling|Soft bunny-shaped rattles for small hands.
+@handmade|Handmade gift sets
+1|Handmade soap gift box|32|900|8 bars|Coconut oil, Botanicals|Eight wrapped soaps in a wooden-style gift box.
+2|Candle gift set|35|1100|4 jars|Soy wax, Glass|Four scented jar candles packed in straw.
+3|Ceramic mug gift set|44|1500|4 mugs|Stoneware|Four leaf-pattern mugs in a ready-to-give box.
+@handmade|Woodcraft & masks
+2|Painted wooden elephant|34|400|15 cm|Sri Lankan timber|A carved elephant with hand-painted festival dress.
+3|Carved wooden box|39|700|20 × 14 × 8 cm|Sri Lankan timber|A keepsake box with deep floral carving on the lid.
+@womens-fashion|Dresses
+2|Wrap dress|36|320|UK 8–18|Viscose, Elastane|A navy wrap dress with three-quarter sleeves and a tie waist.
+3|Linen dress|44|350|UK 8–18|Linen|A long, relaxed dress in natural linen.
+@womens-fashion|Tops & blouses
+1|Puff sleeve blouse|24|180|UK 8–18|Cotton|A crisp white button-front blouse with puff sleeves.
+2|Peplum top|19|170|UK 8–18|Cotton, Elastane|A white short-sleeve top with a flared hem.
+3|Green blouse|29|190|UK 8–18|Satin polyester|A deep green satin blouse with long sleeves.
+@womens-fashion|Sarees & ethnic wear
+2|Kanjivaram silk saree|139|900|5.5 m|Silk|A red silk saree with a wide gold woven border.
+3|Salwar kameez|42|600|S–XXL|Cotton|A blue printed three-piece set with matching dupatta.
+@womens-fashion|Jeans & trousers
+1|High-waisted jeans|33|600|UK 8–18|Cotton denim, Elastane|Straight-leg mid-blue jeans with a high waist.
+2|Wide-leg trousers|34|450|UK 8–18|Polyester, Viscose|Flowing stone-colour trousers with front pleats.
+3|Linen trousers|32|380|UK 8–18|Linen|Loose striped trousers with a drawstring waist.
+@womens-fashion|Nightwear & lingerie
+2|Satin robe|26|250|S–XL|Satin polyester|A short red robe with a tie belt.
+3|Nightdress|21|230|S–XL|Cotton|A floral cotton nightdress with short sleeves.
+@womens-fashion|Activewear
+2|Running jacket|38|300|S–XL|Polyester, Elastane|A close-fit black zip jacket with thumbholes.
+3|Workout top|20|140|S–XL|Recycled polyester|A breathable dark grey training T-shirt.
+@mens-fashion|T-shirts & polos
+1|Crew neck T-shirt|12|180|S–XXL|Cotton|A navy everyday T-shirt in combed cotton.
+3|Striped T-shirt|15|190|S–XXL|Cotton|Navy and white stripes in soft jersey.
+@mens-fashion|Shirts
+2|Linen shirt|32|230|S–XXL|Linen|A short-sleeve natural linen shirt for warm days.
+3|Checked shirt|27|330|S–XXL|Cotton flannel|A red and black check with chest pockets.
+@mens-fashion|Trousers & jeans
+2|Denim jeans|34|750|W30–W40|Cotton denim|Straight-cut mid-blue jeans.
+3|Cargo trousers|36|650|W30–W40|Cotton twill|Olive trousers with roomy side pockets.
+@mens-fashion|Sarongs & national wear
+1|Batik sarong|29|350|2 m|Cotton, Wax-resist dyes|An amber batik sarong with a black patterned border.
+3|Checked sarong|17|330|2 m|Cotton|A blue and orange checked everyday sarong.
+@mens-fashion|Innerwear & socks
+1|Boxer briefs|22|350|S–XXL, 5-pack|Cotton, Elastane|Five stretch-cotton pairs in greys, blue and black.
+2|Crew socks|14|300|UK 6–11, 4-pack|Cotton, Nylon|Cushioned black socks for work and sport.
+3|Undershirt|9|130|S–XXL|Cotton|A ribbed white sleeveless vest.
+@mens-fashion|Jackets & blazers
+1|Formal blazer|79|900|UK 36–46|Wool blend|A navy single-breasted blazer with a two-button front.
+3|Denim jacket|52|850|S–XXL|Cotton denim|A classic blue trucker jacket.
+@kids-fashion|Girls’ clothing
+1|Girls’ floral dress|18|150|2–8 years|Cotton|A tiny-flower print dress with short sleeves.
+2|Pleated skirt|15|160|4–12 years|Polyester|A pink pleated skirt with a comfy waistband.
+3|Knitted cardigan|20|230|2–10 years|Cotton knit|A pink cable-knit button cardigan.
+@kids-fashion|Boys’ clothing
+1|Boys’ polo shirt|13|130|2–10 years|Cotton|A soft green polo with a two-button neck.
+2|Cotton shorts|12|160|3–12 years|Cotton twill|Tan shorts with an adjustable waist.
+3|Hoodie|19|320|3–12 years|Cotton fleece|A bright blue pullover hoodie with a front pocket.
+@kids-fashion|Baby clothing
+1|Baby bodysuit|8|60|0–18 months|Cotton|A plain pink bodysuit with easy poppers.
+2|Baby sleepsuit|14|120|0–18 months|Cotton|A footed sleepsuit with a playful digger print.
+3|Baby overalls|18|160|3–24 months|Cotton|Soft beige dungarees with button straps.
+@kids-fashion|School uniforms
+3|School uniform shorts|10|180|5–14 years|Polyester, Cotton|Navy school shorts with side pockets.
+@shoes|Women’s shoes
+1|Ballet flats|27|450|UK 3–8|Faux leather|Simple nude flats with a cushioned insole.
+2|Block heels|36|650|UK 3–8|Faux leather|Black court shoes on a steady block heel.
+3|Ankle boots|54|900|UK 3–8|Leather|Brown side-zip boots with a low heel.
+@shoes|Men’s shoes
+2|Loafers|58|850|UK 6–12|Leather|Polished brown penny loafers.
+3|Chelsea boots|72|1100|UK 6–12|Suede|Dark brown pull-on boots with elastic sides.
+@shoes|Sports shoes
+2|Football boots|44|600|UK 6–12|Synthetic|Black and red boots with moulded studs.
+3|Basketball shoes|68|950|UK 6–12|Textile, Rubber|High-top red shoes with ankle support.
+@shoes|Sandals & slippers
+1|Leather sandals|29|400|UK 3–8|Leather|Tan strappy sandals with a flat sole.
+3|Slide sandals|18|380|UK 5–12|Synthetic rubber|Black slip-on slides for pool and home.
+@shoes|Kids’ & school shoes
+2|Children’s trainers|24|420|UK child 6–2|Canvas, Rubber|Colour-block trainers with an easy strap.
+3|Children’s sandals|21|380|UK child 6–2|Textile, Rubber|Closed-toe navy sandals for play.
+@bags-travel|Handbags
+2|Crossbody bag|33|450|22 × 15 × 7 cm|Faux leather|A neat green zip bag with a long strap.
+3|Clutch bag|28|350|19 × 11 × 5 cm|Faux leather, Metal|A gold evening clutch with a chain.
+@bags-travel|Backpacks
+2|School backpack|26|850|40 × 29 × 16 cm|Polyester|A blue backpack with reflective strips and front pockets.
+3|Hiking backpack|64|1700|60 litres|Ripstop nylon|A red trekking pack with a padded, vented back.
+@bags-travel|Luggage & suitcases
+2|Soft-sided suitcase|69|3200|67 cm|Polyester|A light navy suitcase with four wheels and outer pockets.
+3|Duffel bag|48|1200|45 litres|Canvas, Faux leather|A weekend bag with leather-look trim and shoulder strap.
+@bags-travel|Wallets & cardholders
+1|Bifold wallet|27|120|11 × 9 cm|Leather|A tan wallet with card slots and a note pocket.
+3|Zip wallet|24|180|19 × 10 cm|Faux leather|A long burgundy wallet with an all-round zip.
+@bags-travel|Travel accessories
+1|Neck pillow|17|350|28 × 26 cm|Memory foam, Polyester|A supportive grey travel pillow with adjustable cords.
+2|Luggage tags|11|90|Pair|Faux leather|Two tan tags with buckled straps.
+3|Packing cubes|21|420|6-piece set|Polyester|Blue mesh-top cubes that keep a suitcase tidy.
+@watches-jewellery|Men’s watches
+2|Digital watch|59|180|43 mm|Resin, Steel|A tough black digital watch with stopwatch and light.
+3|Men’s leather strap watch|49|160|40 mm|Stainless steel, Leather|A clean white dial on a tan strap.
+@watches-jewellery|Women’s watches
+1|Bracelet watch|39|120|26 mm|Alloy, Glass crystals|A small rose-gold watch with an adjustable bracelet.
+2|Women’s leather strap watch|45|120|32 mm|Stainless steel, Leather|A slim white dial on a deep red strap.
+3|Mesh strap watch|47|130|36 mm|Stainless steel|A silver dial on a fine steel mesh strap.
+@watches-jewellery|Gold & fine jewellery
+2|Solitaire ring|420|60|UK J–R|Gold, Lab-grown diamond|A single round stone on a slim gold band.
+3|Gold bangles|690|90|6 cm|Gold|Openwork bangles with a cut lattice pattern.
+@watches-jewellery|Fashion jewellery
+2|Turquoise statement necklace|22|180|45 cm|Resin beads, Alloy|A bold bib necklace in layered turquoise beads.
+3|Charm bracelet|15|60|18 cm|Silver-plated alloy|A linked bracelet with small hanging charms.
+@watches-jewellery|Sunglasses & eyewear
+2|Optical glasses|32|120|54 mm|Acetate|A black rectangular frame, ready for prescription lenses.
+3|Cat eye sunglasses|26|120|55 mm|Acetate|Tortoiseshell frames with brown tinted lenses.
+@watches-jewellery|Gemstones
+2|Red garnet|95|30|1.2 ct|Natural garnet|A round-cut deep red garnet.
+3|Moonstone|48|30|2 ct|Natural moonstone|An oval cabochon with a soft blue glow.
+@home-living|Bedding & bath
+1|Duvet cover set|39|1500|Double|Cotton|A blue striped duvet cover with two pillowcases.
+2|Bath towels|34|1900|6-piece set|Cotton|Soft blue towels in bath, hand and face sizes.
+3|Memory foam pillow|28|1200|60 × 35 cm|Memory foam, Polyester|A contoured pillow that supports the neck.
+@home-living|Home décor
+1|Decorative vase|46|1800|32 cm|Porcelain|A blue and white patterned vase.
+2|Wall clock|27|800|30 cm|Wood-effect board, Metal|A quiet clock with a pale wood face and black hands.
+3|Wall mirror|58|2600|60 cm|Glass, Woven frame|A round mirror in a wide woven frame.
+@home-living|Lighting
+1|Table lamp|33|1700|42 cm|Ceramic, Linen shade|A ribbed cream lamp with a warm fabric shade.
+2|Floor lamp|52|4200|155 cm|Steel, Fabric shade|A slim lamp with a white drum shade.
+3|Pendant light|41|1600|35 cm|Metal, Wood|A dark dome pendant for kitchens and dining tables.
+@home-living|Storage & organisation
+1|Storage boxes|25|2100|4-piece set|Polypropylene|Clear stacking boxes with clip-on lids.
+2|Shoe rack|30|2800|3 tiers|Metal|A black open rack for nine pairs or more.
+3|Drawer organiser|23|1100|Adjustable|Bamboo|Spring-fit dividers for kitchen and bedroom drawers.
+@home-living|Curtains & rugs
+2|Area rug|119|7000|200 × 140 cm|Wool blend|A red traditional medallion rug.
+3|Sheer curtains|22|700|Pair, 140 × 220 cm|Polyester voile|White curtains that soften daylight.
+@home-living|Cleaning & laundry
+2|Laundry basket|14|1100|45 litres|Polypropylene|A white basket with side grips and air holes.
+3|Drying rack|35|3800|Folding|Steel|A three-level clothes airer that folds flat.
+@furniture|Living room
+2|Coffee table|129|24000|110 × 60 cm|Engineered wood|A low oak-effect table with a storage shelf.
+3|Armchair|189|21000|78 × 82 cm|Velvet, Metal|A mustard velvet chair on slim legs.
+@furniture|Bedroom
+1|Bed frame|219|42000|Queen|Upholstery fabric, Engineered wood|A grey padded bed with a tall channelled headboard.
+2|Bedside table|74|13000|45 × 40 × 55 cm|Engineered wood|A two-drawer oak-effect table.
+3|Wardrobe|265|78000|3 doors|Engineered wood|A tall white wardrobe with hanging and shelf space.
+@furniture|Office furniture
+3|Filing cabinet|149|31000|4 drawers|Steel|A lockable steel cabinet for A4 files.
+@furniture|Dining
+1|Dining table set|329|56000|4 seats|Engineered wood, Upholstery fabric|A dark table with four padded chairs.
+2|Dining chair|64|7000|45 × 50 × 82 cm|Rubberwood, Upholstery fabric|A walnut-finish chair with a soft seat.
+3|Dining bench|89|12000|120 × 35 cm|Rubberwood|A simple bench that slides under the table.
+@furniture|Outdoor & rattan
+2|Patio set|139|17000|Table and 2 chairs|Metal, Acacia|A folding bistro set for balconies and gardens.
+3|Sun lounger|179|19000|195 × 65 cm|Synthetic rattan, Cushion|An adjustable lounger with a cream cushion.
+@furniture|Solid timber furniture
+2|Solid wood chest of drawers|289|45000|5 drawers|Sri Lankan timber|A sturdy chest with metal cup handles.
+3|Teak platform bed|540|68000|King|Sri Lankan timber|A low teak bed with a clean, wide frame.
+@kitchen|Cookware
+1|Frying pan|21|950|28 cm|Aluminium, Non-stick coating|An everyday non-stick pan with a cool handle.
+3|Stockpot|38|2400|10 litres|Stainless steel|A deep pot with a lid for curries and soups.
+@kitchen|Dinnerware
+1|Dinner plates|27|3200|Set of 6, 27 cm|Porcelain|Plain white coupe plates, dishwasher safe.
+2|Soup bowls|24|1900|Set of 4|Porcelain|White bowls with two small handles.
+@kitchen|Kitchen tools & gadgets
+1|Box grater|11|300|4 sides|Stainless steel|Four grating surfaces with a firm top grip.
+2|Vegetable peeler|6|60|15 cm|Steel, Plastic|A sharp Y-shaped peeler for fruit and vegetables.
+3|Garlic press|12|250|18 cm|Stainless steel|A solid press that is easy to rinse clean.
+@kitchen|Drinkware & flasks
+2|Glass tumblers|16|1500|Set of 6, 300 ml|Glass|Clear tumblers for water, juice and iced tea.
+3|Travel mug|23|400|600 ml|Stainless steel|An insulated mug with a handle and sliding lid.
+@kitchen|Food storage
+1|Glass jars|26|2300|Set of 5|Glass, Bamboo lids|Airtight jars for rice, spices and snacks.
+2|Lunch box|18|450|4 sections|BPA-free plastic|A leak-resistant bento box in soft green.
+3|Food containers|29|1400|Set of 10|BPA-free plastic|Stacking containers with four-side clip lids.
+@kitchen|Bakeware
+1|Muffin tray|13|600|12 cups|Carbon steel, Non-stick coating|An even-baking tray for muffins and cupcakes.
+2|Cake tin|14|550|23 cm|Carbon steel, Non-stick coating|A round tin with a quick-release side.
+3|Loaf pan|11|450|23 × 13 cm|Aluminised steel|A deep pan for bread and butter cake.
+@tools|Power tools
+2|Angle grinder|62|2100|115 mm|Metal, Plastic|A corded grinder for cutting and smoothing metal.
+3|Jigsaw|69|2400|500 W|Metal, Plastic|A variable-speed saw for curves and straight cuts.
+@tools|Hand tools
+1|Claw hammer|15|750|450 g head|Steel, Ash|A balanced hammer with a wooden handle.
+2|Screwdriver set|24|1300|10-piece set|Steel, Plastic|Slotted and cross-head drivers in a hard case.
+3|Adjustable wrench|13|450|250 mm|Chrome steel|A smooth-moving wrench for nuts and pipe fittings.
+@tools|Electrical & lighting
+2|Four-socket extension lead|14|500|2 m, UK plug|Plastic, Copper|Four UK sockets on a white lead.
+3|Wall switch|5|110|2 gang|Plastic|A white double light switch with a clean edge.
+@tools|Solar & power backup
+2|Power inverter|215|9000|3 kVA|Metal, Electronics|A wall-mounted solar inverter with a display.
+3|UPS unit|78|5200|600 VA|Plastic, Sealed battery|Short backup power for a router or computer.
+@tools|Plumbing & bathroom
+1|Basin tap|36|1200|Single lever|Chrome-plated brass|A simple chrome mixer tap.
+2|Hand shower|19|500|1.5 m hose|ABS, Stainless steel|A multi-spray shower head with hose.
+3|Bathroom sink|84|11000|60 × 40 cm|Ceramic|A rectangular white countertop basin.
+@tools|Safety & security
+1|Padlock|11|300|50 mm|Brass, Steel|A solid brass padlock with keys.
+2|Door lock|43|1900|Full set|Steel, Zinc alloy|A lever-handle lock set with keys and fittings.
+3|Safety goggles|7|110|One size|Polycarbonate, PVC|Clear vented goggles that fit over glasses.
+@garden|Pots & planters
+1|Terracotta pot|9|1300|20 cm|Terracotta clay|A classic plant pot with a drainage hole.
+2|Hanging planter|17|700|25 cm, pair|Plastic, Metal chain|Two black hanging bowls with chains.
+3|Window box|25|1500|60 cm|Metal|A pale grey rail planter for balconies.
+@garden|Garden tools
+1|Garden trowel|10|250|30 cm|Stainless steel, Ash|A polished trowel with a leather loop.
+2|Pruning shears|18|260|21 cm|Carbon steel|Bypass shears for clean cuts on green stems.
+3|Garden rake|22|1100|150 cm|Steel, Wood|A leaf rake with a long wooden handle.
+@garden|Watering & irrigation
+1|Watering can|14|700|10 litres|Plastic|A green can with a wide sprinkling head.
+2|Hose reel|46|4500|25 m|Plastic, Metal|A free-standing reel with hose and fittings.
+3|Sprinkler|19|650|Up to 200 m²|Plastic, Metal|An oscillating sprinkler with adjustable reach.
+@garden|Outdoor lighting & décor
+2|Outdoor string lights|28|1300|10 m|Plastic, Glass|Warm bulbs to hang over a patio or garden.
+3|Solar garden lantern|21|600|18 cm|Metal|A cut-pattern lantern that lights itself at dusk.
+@garden|BBQ & outdoor cooking
+2|Barbecue tongs|10|250|40 cm|Stainless steel|Long tongs with scalloped tips.
+3|Camping stove|32|1900|Single burner|Steel|A portable gas stove, sold without a gas canister.
+@garden|Plants & seeds
+1|Chilli seeds|3|15|1 packet|Seeds|A packet of hot chilli pepper seeds.
+2|Orchid plant|24|900|50 cm, potted|Live plant|A pink moth orchid in a white pot.
+3|Basil plant|6|500|Potted|Live plant|A leafy basil plant for the kitchen window.
+@grocery|Tea & coffee
+1|Dilmah Ceylon tea|9|300|100 tea bags|Black tea|Single-origin Ceylon black tea in tagless bags.
+2|Zesta green tea|5|90|25 tea bags|Green tea|Light Ceylon green tea bags.
+3|Harischandra ground coffee|6|220|200 g|Coffee|Traditional Sri Lankan ground coffee.
+@grocery|Rice & grains
+1|Red rice|4|1050|1 kg|Red rice|Whole-grain Sri Lankan red rice.
+2|Keeri Samba rice|5|1050|1 kg|White rice|Small, fragrant grains for festive meals.
+3|Rolled oats|5|1050|1 kg|Oats|Quick-cooking oats for breakfast and baking.
+@grocery|Spices & condiments
+2|Wijaya roasted curry powder|5|520|500 g|Coriander, Cumin, Chilli, Spices|A dark roasted blend for Sri Lankan curries.
+3|MD mango chutney|4|700|460 g|Mango, Sugar, Spices|Sweet and spicy mango chutney.
+@grocery|Snacks & sweets
+1|Munchee ginger biscuits|2|100|80 g|Wheat flour, Sugar, Ginger|Crisp ginger biscuits for tea time.
+2|Ritzbury milk chocolate|3|110|100 g|Milk, Sugar, Cocoa|A smooth Sri Lankan milk chocolate bar.
+3|Cassava chips|3|120|100 g|Cassava, Chilli, Salt|Crunchy, lightly spiced cassava chips.
+@grocery|Beverages
+1|Elephant House ginger beer|3|700|400 ml|Water, Sugar, Ginger|The well-known Sri Lankan ginger beer.
+2|Kist mango nectar|2|250|200 ml|Mango pulp, Water, Sugar|A sweet, ready-to-drink mango nectar.
+@grocery|Cooking essentials
+2|Coconut milk|3|450|400 ml|Coconut, Water|Rich canned coconut milk for curries and sweets.
+3|Table salt|2|420|400 g|Iodised salt|Fine iodised salt for cooking and the table.
+@grocery|Household cleaning
+1|Dishwashing liquid|4|850|750 ml|Surfactants, Fragrance|A lemon-scented liquid that cuts grease.
+3|Citrus floor cleaner|4|1050|1 litre|Surfactants, Fragrance|A lemon floor cleaner for tiles and sealed floors.
+@grocery|Fresh fruit & vegetables
+1|Pineapple|5|1500|1 fruit|Fresh fruit|A ripe whole pineapple.
+3|Okra|3|500|500 g|Fresh vegetable|Tender green okra pods.
+@beauty|Skin care
+1|Face cleanser|16|300|236 ml|Ceramides, Glycerin|A gentle hydrating wash for normal to dry skin.
+2|Moisturising cream|8|260|200 ml|Glycerin, Jojoba oil|A light everyday cream for face and body.
+@beauty|Make-up
+1|Lipstick|14|40|3 g|Waxes, Pigments|A classic red lipstick with a satin finish.
+2|Mascara|12|40|9 ml|Waxes, Pigments|A black mascara that lifts and separates.
+3|Eyeshadow palette|19|150|12 shades|Mineral pigments|Matte and shimmer neutral shades.
+@beauty|Hair care
+1|Shampoo|9|750|680 ml|Surfactants, Conditioning oils|A nourishing shampoo for dry hair.
+2|Conditioner|8|600|530 ml|Conditioning agents|A smoothing conditioner for everyday use.
+3|Hair serum|15|180|100 ml|Plant oils, Silicones|A golden serum that adds shine.
+@beauty|Bath & body
+1|Body wash|7|780|720 ml|Surfactants, Glycerin|A creamy wash that leaves skin soft.
+2|Bath soap|2|90|80 g|Soap base, Fragrance|A purple orchid-scented bar.
+3|Body lotion|8|460|400 ml|Glycerin, Petroleum jelly|A daily lotion for dry skin.
+@beauty|Men’s grooming
+1|Beard trimmer|46|450|20 length settings|Steel, Plastic|A rechargeable trimmer for beard and stubble.
+2|Shaving foam|5|260|200 ml|Glycerin, Fragrance|A rich foam for a close, easy shave.
+3|Beard oil|14|90|30 ml|Argan oil, Jojoba oil|A light oil that softens the beard.
+@beauty|Beauty tools
+1|Makeup brushes|25|300|8-piece set|Synthetic bristles|Face and eye brushes with a zip pouch.
+2|Eyelash curler|7|60|One size|Stainless steel|A curler with a soft silicone pad.
+3|Makeup sponge|6|30|One size|Latex-free foam|A sponge for smooth foundation.
+@beauty|Fragrances
+1|Eau de parfum|98|350|50 ml|Alcohol, Fragrance|A floral fragrance in a glass bottle.
+2|Eau de toilette|89|400|100 ml|Alcohol, Fragrance|A fresh, spicy fragrance for men.
+3|Body mist|14|280|236 ml|Alcohol, Fragrance|A light scented mist for every day.
+@health|Vitamins & supplements
+1|Vitamin C|11|180|100 tablets|Ascorbic acid|1,000 mg vitamin C tablets.
+2|Multivitamins|22|320|200 tablets|Vitamins, Minerals|A daily adult multivitamin.
+3|Fish oil|18|260|120 softgels|Fish oil|Omega-3 fish oil softgels.
+@health|Medical devices
+1|Digital thermometer|8|60|60-second reading|Plastic, Electronics|A simple thermometer with a clear display.
+3|Pulse oximeter|22|90|Fingertip|Plastic, Electronics|Shows blood oxygen and pulse rate in seconds.
+@health|Sports nutrition
+2|Protein bar|3|70|60 g|Milk protein, Almonds|A cookie-dough flavour protein bar.
+3|Electrolyte tablets|8|80|10 tablets|Mineral salts, Citric acid|Orange tablets that dissolve in water.
+@health|Personal hygiene
+1|Toothbrush|4|30|Ultra soft|Plastic, Nylon|A toothbrush with extra-soft bristles.
+2|Toothpaste|4|160|100 ml|Fluoride, Silica|Everyday fluoride toothpaste.
+3|Dental floss|4|40|50 m|Nylon, Wax|Mint waxed floss.
+@health|First aid
+2|Adhesive plasters|5|60|50 assorted|Fabric, Adhesive|Flexible plasters in mixed sizes.
+3|Gauze roll|4|80|7.5 cm wide|Cotton gauze|Soft gauze for dressing small wounds.
+@health|Ayurveda & herbal
+1|Siddhalepa herbal balm|4|90|50 g|Herbal oils, Menthol|The well-known Sri Lankan herbal balm.
+2|Samahan herbal drink mix|7|150|30 sachets|Herbs, Sugar|A warming spiced herbal drink.
+3|Kumarika hair oil|5|230|200 ml|Coconut oil, Herbal extracts|A herbal oil for hair care.
+@baby|Diapers & wipes
+1|Baby diapers|24|2300|Newborn, 82 pack|Absorbent core, Cotton-soft liner|Soft nappies with a wetness indicator.
+2|Baby wipes|4|550|80 wipes|Water, Non-woven fabric|Gentle wipes for hands, face and changes.
+3|Reusable cloth nappy|13|140|Adjustable|Polyester, Bamboo insert|A washable nappy with a lion print.
+@baby|Feeding
+1|Feeding bottle|19|250|2 bottles, 125 ml|BPA-free plastic, Silicone|Bottles with a soft, wide teat.
+2|Silicone bib|9|120|6 months +|Food-grade silicone|A wipe-clean bib with a food catcher.
+3|Baby bowl and spoon|12|200|Suction base|Food-grade silicone, Wood|A no-slip bowl with a matching spoon.
+@baby|Strollers & car seats
+2|Infant car seat|115|4800|0–13 kg|Plastic, Polyester|A rear-facing seat with a sun canopy.
+3|Double stroller|245|14500|2 seats|Aluminium, Polyester|A side-by-side pushchair for twins or siblings.
+@baby|Nursery
+1|Baby cot|159|24000|120 × 60 cm|Painted wood|A white cot with fixed slatted sides.
+2|Changing table|124|18000|2 shelves|Painted wood|A white table with a pad and open shelves.
+3|Nursery rocking chair|235|29000|76 × 85 cm|Upholstery fabric, Wood|A buttoned grey chair with a gentle rock.
+@baby|Baby care
+1|Baby shampoo|5|340|300 ml|Mild surfactants|A mild shampoo for a baby’s hair.
+2|Baby lotion|6|550|500 ml|Glycerin, Fragrance|A light daily lotion for soft skin.
+3|Baby bathtub|22|1700|75 cm|Plastic|A blue bath with a smooth rim and drain plug.
+@baby|Maternity
+2|Maternity dress|39|350|S–XL|Viscose|A long floral dress with room to grow.
+3|Maternity jeans|36|550|UK 8–18|Cotton denim, Elastane|Light jeans with a soft over-bump band.
+@pets|Dog supplies
+2|Dog bed|45|2600|90 × 60 cm|Polyester, Foam|A thick bed with a removable cover.
+3|Dog leash|11|180|1.8 m|Nylon, Metal clip|A strong red lead with a padded loop.
+@pets|Cat supplies
+1|Cat tree|68|11000|135 cm|Sisal, Plush, Board|Perches, posts and a hideaway for climbing cats.
+2|Cat litter tray|15|1000|45 × 35 cm|Plastic|A deep blue tray with a scoop.
+3|Feather wand|7|60|2-pack|Feathers, Plastic|Dangling feather toys for active play.
+@pets|Fish & aquarium
+1|Fish tank|89|5200|19 litres|Glass, LED light|A compact planted tank with light and filter.
+2|Aquarium filter|19|450|Internal|Plastic, Sponge|A quiet filter for small and medium tanks.
+3|Fish food|13|650|Flakes|Fish meal, Vitamins|Everyday flakes for tropical fish.
+@pets|Birds
+2|Bird feeder|17|600|Hanging|Plastic, Metal|A clear seed feeder with a covered roof.
+3|Bird swing|8|150|25 cm|Wood, Rope|A colourful swing for parrots and budgies.
+@pets|Grooming & health
+1|Pet brush|12|200|Slicker brush|Plastic, Steel pins|A brush that lifts loose hair and tangles.
+2|Pet shampoo|11|400|355 ml|Oat extract, Surfactants|A gentle oatmeal shampoo for dogs.
+3|Pet nail clippers|9|110|One size|Stainless steel|Small clippers with soft-grip handles.
+@toys|Building blocks
+1|Wooden blocks|26|1700|100 pieces|Painted wood|Bright shapes for stacking and sorting.
+2|LEGO Classic brick set|49|1500|Ages 4+|ABS plastic|A mixed box of bricks and building ideas.
+3|Magnetic building tiles|45|1300|32 pieces|ABS plastic, Magnets|Clear colour tiles that click together.
+@toys|Dolls & action figures
+1|Barbie fashion doll|18|300|30 cm|Plastic, Fabric|A fashion doll in a pink party dress.
+2|Spider-Man action figure|16|280|24 cm|Plastic|A poseable superhero figure.
+3|Baby doll|27|700|35 cm|Vinyl, Fabric|A soft-bodied doll with a sleepsuit and bottle.
+@toys|Educational & STEM
+1|Microscope kit|42|900|Ages 6+|Plastic, Glass|A child-friendly microscope with activities.
+3|Counting frame|17|700|100 beads|Wood|An abacus for early counting and sums.
+@toys|Board games & puzzles
+1|Chess set|39|1600|38 cm board|Wood|A folding-style board with carved pieces.
+2|Jigsaw puzzle|18|800|1,000 pieces|Card|A mountain lake scene to build together.
+3|Scrabble|24|900|2–4 players|Card, Plastic|The classic crossword board game.
+@toys|Remote control toys
+2|Remote control boat|46|900|35 cm|Plastic, Electronics|A fast red boat for calm water.
+3|Remote control helicopter|38|500|22 cm|Plastic, Metal|A small helicopter with a simple controller.
+@toys|Outdoor play
+1|Garden slide|79|6500|Ages 18 months +|Plastic|A red folding slide for small children.
+2|Trampoline|229|42000|2.4 m|Steel, Polypropylene|A garden trampoline with a safety net.
+3|Swing set|185|34000|3 seats|Steel, Plastic|A strong frame with three swings.
+@sports|Cricket
+1|Cricket bat|89|1300|Full size|English willow|A full-size bat with a cane handle.
+3|Batting gloves|32|400|Adult|Leather, Foam|Padded gloves with firm finger protection.
+@sports|Football & rugby
+2|Rugby ball|24|500|Size 5|Rubber, Polyester|A grippy training ball.
+3|Football shin guards|13|220|S–L|Plastic, Foam|Light guards with two straps.
+@sports|Badminton & racket sports
+1|Badminton racket|42|200|Strung|Carbon fibre|A light racket for club players.
+2|Feather shuttlecocks|22|130|12 pack|Goose feather, Cork|A tube of twelve feather shuttles.
+3|Tennis racket|84|420|Strung|Graphite|A blue racket with a comfortable grip.
+@sports|Fitness equipment
+1|Dumbbells|49|10500|Pair, 2 × 5 kg|Rubber, Steel|Hex dumbbells that do not roll away.
+2|Kettlebell|27|5200|5 kg|Cast iron|A single-piece bell with a wide handle.
+3|Resistance bands|12|200|5 bands|Latex|Five strengths with a carry pouch.
+@sports|Cycling
+2|Cycling helmet|45|400|M–L|Polycarbonate, EPS foam|A light vented helmet with an easy dial fit.
+3|Bicycle pump|23|1300|Floor pump|Steel, Plastic|A tall pump with a pressure gauge.
+@sports|Camping & hiking
+2|Sleeping bag|48|1500|210 cm|Nylon, Polyester filling|A red mummy bag for cool nights.
+3|Hiking poles|34|600|Pair, 65–135 cm|Aluminium|Telescopic poles with wrist straps.
+@sports|Swimming
+2|Swim cap|8|60|Adult|Silicone|A stretchy blue cap.
+3|Swim fins|29|900|UK 5–11|Rubber|Short blue fins for training.
+@sports|Yoga
+2|Yoga blocks|19|900|Pair|Cork|Two firm natural cork blocks.
+3|Yoga strap|8|150|2.4 m|Cotton|A purple strap with metal rings.
+@books|Fiction
+1|The Seven Moons of Maali Almeida|14|380|Paperback|Paper|Shehan Karunatilaka’s prize-winning novel set in Colombo.
+2|Madol Doova|7|250|Paperback, Sinhala|Paper|Martin Wickramasinghe’s much-loved island adventure.
+3|The Village in the Jungle|12|280|Paperback|Paper|Leonard Woolf’s novel of rural life in Ceylon.
+@books|Non-fiction
+1|Atomic Habits|16|420|Paperback|Paper|James Clear’s guide to building better habits.
+2|A Brief History of Time|13|300|Paperback|Paper|Stephen Hawking’s introduction to the universe.
+3|The Story of My Life|9|250|Paperback|Paper|The autobiography of Helen Keller.
+@books|Children’s books
+1|The Very Hungry Caterpillar|10|300|Board book|Card|Eric Carle’s picture-book classic.
+2|The Gruffalo|10|250|Board book|Card|Julia Donaldson and Axel Scheffler’s forest story.
+3|Matilda|9|260|Paperback|Paper|Roald Dahl’s story of a very clever girl.
+@books|School supplies
+1|Pencil case|6|90|20 cm|Polyester|A simple blue zip case.
+3|Geometry set|8|220|Tin box|Metal, Plastic|Compass, protractor, set squares and ruler.
+@books|Office supplies
+1|Stapler|9|300|Full strip|Metal, Plastic|A black desktop stapler.
+2|Ring binder|5|400|A4|Polypropylene|A sturdy two-ring binder.
+3|Sticky notes|6|200|Cube pad|Paper|Bright notes in a mixed-colour cube.
+@books|Art supplies
+1|Watercolour paints|34|500|24 colours|Pigments, Plastic box|Half pans in a folding mixing palette.
+2|Sketchbook|12|500|A4, 100 sheets|Paper|Spiral-bound paper for pencil and ink.
+3|Paint brushes|11|80|10-piece set|Synthetic hair, Wood|Fine brushes for detail work.
+@music|Guitars
+2|Electric guitar|245|4800|Full size|Hardwood, Steel strings|A red double-cutaway guitar with three pickups.
+3|Bass guitar|259|5200|4 strings|Hardwood, Steel strings|A sunburst bass with a slim neck.
+@music|Keyboards & pianos
+2|Digital piano|520|24000|88 keys|Plastic, Wood stand|Weighted keys on a slim matching stand.
+3|Upright piano|3900|220000|88 keys|Wood, Steel strings|A polished black acoustic piano.
+@music|Drums & percussion
+1|Drum kit|590|42000|5-piece|Wood, Brass cymbals|A blue acoustic kit with cymbals and stands.
+2|Tabla|145|8500|Pair|Metal, Wood, Leather|A tuned pair with cushions and covers.
+3|Cajon|94|5200|48 cm|Birch plywood|A box drum with a crisp snare sound.
+@music|Studio & recording
+1|Condenser microphone|215|1600|XLR|Metal|A studio microphone with shock mount and pop filter.
+2|Audio interface|149|700|2 inputs, USB|Metal, Electronics|Record a voice and an instrument to a computer.
+3|Studio monitor speakers|329|12000|Pair, 5 inch|Wood, Electronics|Clear, balanced speakers for mixing.
+@music|Instrument accessories
+1|Guitar tuner|12|50|Clip-on|Plastic, Electronics|A clip-on tuner with a bright screen.
+2|Music stand|21|1300|Folding|Steel|A light stand with a carry bag.
+3|Guitar strings|9|40|Medium gauge|Bronze|A set of six acoustic guitar strings.
+@automotive|Car accessories
+1|Car floor mats|32|3600|4-piece set|Rubber|Deep-tread mats that trap mud and water.
+2|Steering wheel cover|16|450|38 cm|Leather|A stitched black cover with good grip.
+3|Car phone holder|15|180|Air-vent mount|Plastic, Silicone|A firm holder that turns either way.
+@automotive|Car electronics
+2|Car stereo|165|2100|Double DIN|Metal, Electronics|A touchscreen stereo with Bluetooth.
+3|Reversing camera|38|800|4.3 inch screen|Plastic, Electronics|A camera, screen and cables for safer parking.
+@automotive|Car care
+1|Car shampoo|11|550|473 ml|Surfactants|A rich shampoo that protects the shine.
+2|Car wax|14|450|400 g|Carnauba wax|A paste wax with an applicator.
+3|Microfibre towels|13|500|Pack of 12|Microfibre|Soft towels in three colours.
+@automotive|Motorbike & helmets
+2|Motorcycle gloves|36|350|S–XXL|Leather|Vented black gloves with knuckle protection.
+3|Motorcycle jacket|118|2300|S–XXL|Textile, Protective padding|A black riding jacket with removable armour.
+@automotive|Tyres & parts
+1|Car tyre|74|9000|205/55 R16|Rubber, Steel|An all-season tyre for family cars.
+2|Brake pads|34|1500|Front set|Friction material, Steel|Four pads with fitting clips.
+3|Oil filter|9|400|Spin-on|Steel, Filter paper|A standard spin-on engine oil filter.
+@automotive|Car batteries
+1|Varta starter battery|115|15500|12 V|Lead-acid battery|A maintenance-free starter battery.
+2|Bosch AGM battery|169|17500|12 V, 60 Ah|AGM battery|A battery for cars with start-stop.
+3|Exide EFB battery|139|17000|12 V, 65 Ah|EFB battery|An enhanced battery for busy city driving.
+@mobiles|Smartphones
+1|Apple iPhone 15|729|350|6.1 inch, 128 GB|Aluminium, Glass|A blue iPhone 15 with a dual camera.
+2|Samsung Galaxy S24|699|330|6.2 inch, 256 GB|Aluminium, Glass|A compact flagship phone in cream.
+3|Google Pixel 8|549|340|6.2 inch, 128 GB|Aluminium, Glass|A grey Pixel with a clean Android system.
+@mobiles|Tablets
+1|Apple iPad|379|750|10.9 inch, 64 GB|Aluminium, Glass|A blue iPad for study, films and drawing.
+2|Samsung Galaxy Tab A9|169|550|8.7 inch, 64 GB|Metal, Glass|A small tablet that is easy to hold.
+3|Lenovo Tab M10|149|700|10.1 inch, 64 GB|Metal, Glass|A family tablet with a wide screen.
+@mobiles|Feature phones
+1|Nokia 105|24|150|1.8 inch|Polycarbonate|A simple blue phone with long standby time.
+2|Nokia 3310 (2017)|49|170|2.4 inch|Polycarbonate|The modern version of a famous phone.
+3|Nokia 2660 Flip|69|200|2.8 inch|Polycarbonate|A flip phone with large, clear buttons.
+@mobiles|Cases & covers
+1|Silicone case|15|60|iPhone sizes|Silicone|A soft dark green case with a lined inside.
+3|Folio case|19|110|iPhone sizes|Faux leather|A brown wallet case with card slots.
+@mobiles|Chargers & cables
+1|USB-C charger|19|120|20 W, UK plug|Plastic, Electronics|A compact fast charger with a UK plug.
+2|USB-C cable|9|60|2 m|Nylon, Copper|A braided cable that resists tangles.
+3|Wireless charger|22|160|15 W|Plastic, Electronics|A flat charging pad for phones and earbuds.
+@mobiles|Screen protectors
+2|Privacy screen protector|12|70|Phone sizes|Tempered glass|Darkens the screen when seen from the side.
+3|Tablet screen protector|14|150|10.9 inch|Tempered glass|Clear glass that keeps scratches off a tablet.
+@mobiles|Power banks
+2|Magnetic power bank|35|240|10,000 mAh|Lithium battery|Snaps to the back of a phone and stands up.
+3|Solar power bank|32|420|20,000 mAh|Lithium battery, Solar panel|A rugged power bank with a torch.
+@computers|Laptops
+1|Apple MacBook Air|949|1900|13.3 inch|Aluminium|A thin, quiet laptop with all-day battery life.
+2|Lenovo ThinkPad|899|2500|16 inch|Metal, Plastic|A business laptop with a comfortable keyboard.
+3|ASUS VivoBook|579|2300|15.6 inch|Metal, Plastic|A slim everyday laptop in silver.
+@computers|Desktops & all-in-ones
+1|Desktop tower|529|8500|Tower|Steel, Plastic|A dependable tower for home and office work.
+2|Apple iMac|1399|7200|24 inch|Aluminium, Glass|A green all-in-one with matching keyboard and mouse.
+3|Intel NUC mini PC|389|1300|Mini PC|Metal, Plastic|A palm-size computer that fits behind a screen.
+@computers|Monitors
+2|Curved monitor|429|14000|49 inch|Plastic, Metal|An extra-wide curved screen for work and play.
+3|Portable monitor|189|1500|15.6 inch|Metal, Plastic|A second screen that runs from one USB-C cable.
+@computers|Keyboards & mice
+1|Wireless keyboard|42|900|Full size|Plastic|A comfortable keyboard with a palm rest.
+2|Wireless mouse|69|250|Right-handed|Plastic|An ergonomic mouse with a precise scroll wheel.
+@computers|Storage & memory
+2|RAM modules|98|150|4-piece kit|Electronics|Memory modules for desktop upgrades.
+3|USB flash drive|14|30|64 GB|Metal|A fast USB 3.0 drive with a metal body.
+@computers|Networking
+1|Wi-Fi router|28|500|300 Mbps|Plastic, Electronics|A simple white router with two antennas.
+2|Network switch|34|700|8 ports|Metal|An eight-port switch for home and office.
+3|Wi-Fi extender|26|250|UK plug|Plastic, Electronics|Plugs into the wall to reach weak spots.
+@computers|Printers & ink
+2|Laser printer|189|8500|A4 mono|Plastic, Electronics|Fast black-and-white printing for the office.
+3|Ink cartridges|49|250|5-colour pack|Plastic, Ink|A multipack for compatible inkjet printers.
+@electronics|Televisions
+1|LG OLED TV|1190|24000|55 inch|Metal, Glass|An OLED screen with deep blacks and rich colour.
+@electronics|Headphones & earbuds
+3|Wired earphones|12|50|3.5 mm|Plastic, Copper|In-ear earphones with a microphone.
+@electronics|Speakers & soundbars
+2|Soundbar system|349|13000|5.1 channel|Plastic, Electronics|A soundbar with subwoofer and rear speakers.
+3|Bookshelf speakers|129|6500|Pair|Wood, Electronics|Powered wood-finish speakers with a remote.
+@electronics|Cameras
+2|DSLR camera|579|1500|18–55 mm lens|Plastic, Glass|A DSLR with an easy starter lens.
+@electronics|Wearables
+2|Fitness tracker|39|80|1.6 inch|Plastic, Silicone|Tracks steps, sleep and heart rate.
+3|Smart ring|279|60|Sizes 6–13|Titanium|A gold ring that follows sleep and activity.
+@electronics|Smart home
+2|Smart bulb|29|120|E27|Plastic, Electronics|A bulb with millions of colours and app control.
+3|Smart speaker|49|450|Round|Fabric, Electronics|A small voice-controlled speaker.
+@appliances|Refrigerators
+2|Side-by-side refrigerator|899|98000|560 litres|Steel, Plastic|A wide two-door fridge freezer in steel grey.
+3|Mini fridge|129|15000|45 litres|Steel, Plastic|A quiet small fridge for a bedroom or office.
+@appliances|Washing machines
+2|Top-loading washing machine|299|36000|8 kg|Steel, Plastic|A simple top-loader with a glass lid.
+3|Twin tub washing machine|179|24000|7 kg|Plastic|Separate wash and spin tubs that save water.
+@appliances|Air conditioners & fans
+3|Ceiling fan|94|5500|132 cm|Metal, Wood|A three-blade fan with a calm, pale finish.
+@appliances|Kitchen appliances
+2|KitchenAid blender|189|4500|1.4 litres|Metal, Plastic|A red countertop blender for smoothies and soups.
+@appliances|Vacuum cleaners
+2|Robot vacuum|219|4200|App control|Plastic, Electronics|Cleans by itself and returns to charge.
+3|Canister vacuum|98|5800|3 litres|Plastic|A light red vacuum with a long hose.
+@appliances|Irons & garment care
+2|Garment steamer|36|1100|Handheld|Plastic|Removes creases from hanging clothes.
+3|Ironing board|44|5600|122 × 38 cm|Steel, Cotton|A folding board with a padded blue cover.
+@appliances|Water purifiers
+1|Water filter jug|29|900|2.4 litres|Plastic, Carbon filter|A fridge jug with one filter cartridge.
+3|Tap water filter|27|500|Tap mounted|Plastic, Carbon filter|Fits on the tap and switches on when needed.
+@gaming|Consoles
+1|PlayStation 5|529|5200|Disc edition|Plastic, Electronics|A PlayStation 5 with one wireless controller.
+2|Xbox Series X|519|5000|1 TB|Plastic, Electronics|A powerful 4K console with one controller.
+3|Nintendo Switch|299|1500|6.2 inch|Plastic, Electronics|Play on the TV or in your hands.
+@gaming|Video games
+1|Mario Kart 8 Deluxe|49|70|Nintendo Switch|Game card|A colourful racing game for the whole family.
+2|EA Sports FC 24|34|90|PlayStation 5|Game disc|A football game with clubs from around the world.
+3|Minecraft|24|90|Xbox One|Game disc|Build, explore and survive in a world of blocks.
+@gaming|Controllers & accessories
+1|DualSense wireless controller|69|350|PlayStation 5|Plastic, Electronics|The white PlayStation 5 controller.
+2|Racing wheel and pedals|259|7200|Wheel and 3 pedals|Metal, Leather|A force-feedback wheel for driving games.
+3|Controller charging dock|22|350|2 controllers|Plastic, Electronics|Charges two PlayStation 5 controllers at once.
+@gaming|Gaming chairs
+2|Fabric gaming chair|289|24000|Up to 130 kg|Fabric, Steel|A soft grey fabric chair with full support.
+3|Floor rocker gaming chair|149|15000|Foldable|Faux leather, Foam|A low rocking chair for console players.
+@gaming|PC gaming gear
+1|Gaming mouse|54|180|Wired|Plastic, Electronics|A light mouse with colour lighting and side buttons.

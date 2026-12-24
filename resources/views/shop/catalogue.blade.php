@@ -4,7 +4,7 @@
     $list = collect($demo['products'])->filter(fn ($p) => in_array($p['status'], ['Live', 'Coming soon']));
     $items = $list->map(fn ($p, $slug) => [
         'd' => $p['dept'], 'c' => $p['category'], 'price' => $p['price'], 'soon' => ! empty($p['restrict']), 'ships' => $p['ships'],
-        'text' => strtolower($p['name'].' '.$p['category'].' '.$demo['departments'][$p['dept']]['name'].' '.$demo['makers'][$p['maker']]['name'].' '.implode(' ', $p['materials'])),
+        'text' => ' '.preg_replace('/[^\pL\pN]+/u', ' ', mb_strtolower($p['name'].' '.$p['category'].' '.$demo['departments'][$p['dept']]['name'].' '.$demo['makers'][$p['maker']]['name'].' '.implode(' ', $p['materials']))),
         'region' => $demo['makers'][$p['maker']]['district'],
     ])->values();
     $top = (int) ceil($list->max('price') / 10) * 10;
@@ -16,7 +16,7 @@
      x-data="{ items: @js($items), q: @js(request('q', '')), dept: @js(request('d')), sub: @js(request('c')), max: {{ $top }}, ships: false, avail: 'all', sort: 'featured', regions: @js($regions), open: @js(request('d')),
         show(p) {
             return (!this.dept || p.d === this.dept) && (!this.sub || p.c === this.sub) && p.price <= this.max
-                && p.text.includes(this.q.toLowerCase().trim()) && (!this.ships || p.ships[this.dest])
+                && this.q.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean).every(w => p.text.includes(' ' + w)) && (!this.ships || p.ships[this.dest])
                 && (this.avail === 'all' || (this.avail === 'live') === !p.soon) && this.regions.includes(p.region);
         },
         order(p, i) { return this.sort === 'low' ? Math.round(p.price * 100) : this.sort === 'high' ? 100000 - Math.round(p.price * 100) : (p.soon ? 1000 + i : i) },
@@ -25,7 +25,7 @@
     <nav class="text-xs text-stone-500"><a href="/shop" class="hover:underline">Home</a> / <a href="/shop/categories" class="hover:underline">Categories</a> / <span class="text-stone-700">Shop all</span></nav>
     <div class="mt-2 flex flex-wrap items-end justify-between gap-4">
         <div>
-            <h1 class="font-display text-3xl font-semibold">Shop all</h1>
+            <h1 class="font-display text-4xl font-semibold text-brand-950 md:text-5xl">Shop all</h1>
             <p class="text-sm text-stone-600 mt-1">{{ $list->count() }} products in {{ count($demo['departments']) }} departments from {{ count($demo['makers']) }} verified sellers and makers.</p>
         </div>
         <div class="flex items-center gap-3 text-sm">
@@ -93,7 +93,7 @@
                 <template x-if="sub"><button @click="sub = null" class="inline-flex items-center gap-1 rounded-full bg-stone-100 px-3 py-1 text-xs"><span x-text="sub"></span> <x-icon name="x" class="h-3 w-3"/></button></template>
                 <template x-if="q"><button @click="q = ''" class="inline-flex items-center gap-1 rounded-full bg-stone-100 px-3 py-1 text-xs">“<span x-text="q"></span>” <x-icon name="x" class="h-3 w-3"/></button></template>
             </div>
-            <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6 content-start">
+            <div class="grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-5 xl:grid-cols-4 content-start">
                 @foreach ($list as $slug => $p)
                     <div x-show="show(items[{{ $loop->index }}])" :style="'order:' + order(items[{{ $loop->index }}], {{ $loop->index }})">
                         @include('partials.product-card')

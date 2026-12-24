@@ -81,6 +81,7 @@ class Catalog
         foreach (self::GROUPS as $group => $slugs) {
             foreach ($slugs as $slug) {
                 $all[$slug]['group'] = $group;
+                $all[$slug]['photo'] = ProductPhotos::cover($slug);
             }
         }
 
@@ -501,5 +502,26 @@ class Catalog
             'car-battery-45ah' => $p('12 V maintenance-free car battery, 45 Ah', 'automart', 'automotive', 'Car batteries', 89.00, 12000, '45 Ah', ['Lead-acid, sealed'], 'battery', 'A sealed battery for small and mid-size cars.', 4),
             'tyre-inflator' => $p('Cordless tyre inflator', 'automart', 'automotive', 'Car accessories', 39.00, 700, '150 PSI', ['Digital gauge'], 'car', 'Set the pressure and it stops on its own. Also pumps bikes and balls.', 12),
         ];
+    }
+
+    /**
+     * Adds the real photo to each product, plus one product for every photo not used yet.
+     * Products with a photo come first; the rest keep their drawn artwork.
+     */
+    public static function withPhotos(array $products): array
+    {
+        foreach (ProductPhotos::MATCHES as $slug => $n) {
+            $products[$slug]['photo'] = ProductPhotos::path($products[$slug]['dept'], $products[$slug]['category'], $n);
+        }
+        foreach (ProductPhotos::products() as $slug => $p) {
+            $restrict = self::restriction($p['dept'], $p['category']);
+            $products[$slug] = $p + [
+                'status' => $restrict ? 'Coming soon' : 'Live', 'restrict' => $restrict, 'ships' => ['GB' => ! $restrict, 'AU' => ! $restrict],
+                'pattern' => self::departments()[$p['dept']]['pattern'],
+            ];
+        }
+        $products = array_map(fn ($p) => $p + ['photo' => null], $products);
+
+        return array_filter($products, fn ($p) => $p['photo']) + $products;
     }
 }

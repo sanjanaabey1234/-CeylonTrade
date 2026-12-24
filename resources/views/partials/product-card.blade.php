@@ -2,20 +2,24 @@
     $m = $demo['makers'][$p['maker']];
     $soon = ! empty($p['restrict']);
 @endphp
-<a href="/shop/product/{{ $slug }}" class="group block">
-    <x-art :pattern="$p['pattern']" class="aspect-[4/5] rounded-xl ring-1 ring-stone-200 group-hover:ring-brand-400 transition {{ $soon ? 'opacity-80' : '' }}">
-        <span class="absolute top-2 left-2 max-w-[60%] truncate rounded-full bg-white/90 px-2 py-0.5 text-[10px] font-semibold text-stone-700">{{ $p['category'] }}</span>
+<a href="/shop/product/{{ $slug }}" class="group flex h-full flex-col overflow-hidden rounded-2xl bg-white ring-1 ring-stone-200/80 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-brand-950/10 hover:ring-brand-300">
+    <x-art :pattern="$p['pattern']" :photo="$p['photo']" class="aspect-square w-full border-b border-stone-100">
         @if ($soon)
-            <span class="absolute top-2 right-2 rounded-full bg-stone-800 px-2 py-0.5 text-[10px] font-semibold text-white">Coming soon</span>
-        @else
-            <span class="absolute top-2 right-2 rounded-full px-2 py-0.5 text-[10px] font-semibold" :class="dest && {{ json_encode($p['ships']) }}[dest] ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white'"
-                  x-text="dest && {{ json_encode($p['ships']) }}[dest] ? 'Ships to ' + dest : 'Not to ' + dest"></span>
+            <span class="absolute left-2.5 top-2.5 rounded-full bg-brand-950/90 px-2.5 py-1 text-[11px] font-semibold text-white">Coming soon</span>
+        @elseif ($p['stock'] <= 2)
+            <span class="absolute left-2.5 top-2.5 rounded-full bg-saffron-600 px-2.5 py-1 text-[11px] font-semibold text-white">Only {{ $p['stock'] }} left</span>
         @endif
-        @if (! $soon && $p['stock'] <= 2)
-            <span class="absolute bottom-2 left-2 rounded bg-saffron-500 px-1.5 py-0.5 text-[10px] font-semibold text-white">Only {{ $p['stock'] }} left</span>
+        @if (! $soon && in_array(false, $p['ships'], true))
+            <span x-show="!{{ json_encode($p['ships']) }}[dest]" x-cloak class="absolute right-2.5 top-2.5 rounded-full bg-rose-700 px-2.5 py-1 text-[11px] font-semibold text-white">Not to <span x-text="dest"></span></span>
         @endif
+        @unless ($p['photo'])<span class="absolute bottom-2.5 left-2.5 rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-medium text-stone-700">Drawing · photo to come</span>@endunless
     </x-art>
-    <p class="mt-2.5 text-sm font-medium text-stone-900 group-hover:text-brand-800 leading-snug">{{ $p['name'] }}</p>
-    <p class="text-xs text-stone-500">{{ $m['name'] }} · {{ $m['district'] }}</p>
-    <p class="mt-1 font-semibold tnum {{ $soon ? 'text-stone-400' : '' }}">{{ usd($p['price']) }}</p>
+    <div class="flex flex-1 flex-col p-3.5">
+        <p class="truncate text-xs text-stone-500">{{ $p['category'] }}</p>
+        <p class="mt-1 line-clamp-2 text-sm font-semibold leading-snug text-stone-900 group-hover:text-brand-700">{{ $p['name'] }}</p>
+        <div class="mt-auto pt-2.5">
+            <p class="text-lg font-semibold leading-none tnum {{ $soon ? 'text-stone-500' : 'text-brand-900' }}">{{ usd($p['price']) }}</p>
+            <p class="mt-1.5 truncate text-xs text-stone-500">{{ $m['name'] }}, {{ $m['district'] }}</p>
+        </div>
+    </div>
 </a>

@@ -22,7 +22,7 @@
         @foreach (collect($demo['makers'])->sortBy(fn ($m) => $m['type'] === 'Store' ? 1 : 0) as $mslug => $m)
             @php $mine = $all->where('maker', $mslug); @endphp
             <a href="/shop/maker/{{ $mslug }}" x-show="(!district || district === @js($m['district'])) && (!type || type === @js($m['type']))" class="group overflow-hidden rounded-2xl bg-white ring-1 ring-stone-200 hover:ring-brand-400">
-                <x-art :pattern="$m['pattern']" class="h-28"/>
+                <div class="flex h-36 gap-0.5">@forelse (array_slice($m['photos'], 0, 3) as $ph)<x-art :photo="$ph" class="flex-1"/>@empty<x-art :pattern="$m['pattern']" class="flex-1"/>@endforelse</div>
                 <div class="p-4">
                     <p class="font-semibold group-hover:text-brand-700">{{ $m['name'] }}</p>
                     <p class="text-xs text-stone-500">{{ $m['craft'] }} · {{ $m['district'] }} · since {{ $m['since'] }}</p>

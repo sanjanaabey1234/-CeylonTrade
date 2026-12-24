@@ -21,7 +21,7 @@
                     @foreach ($items as [$slug, $qty])
                         @php $p = $demo['products'][$slug]; @endphp
                         <div class="flex gap-4 py-3 first:pt-0">
-                            <x-art :pattern="$p['pattern']" class="h-20 w-20 rounded-lg shrink-0"/>
+                            <x-art :pattern="$p['pattern']" :photo="$p['photo'] ?? null" class="h-20 w-20 rounded-lg shrink-0"/>
                             <div class="flex-1"><a href="/shop/product/{{ $slug }}" class="font-medium hover:underline">{{ $p['name'] }}</a><p class="text-xs text-stone-500">{{ $p['dims'] }} · {{ $p['weight'] }} g</p><x-badge tone="green" class="mt-1.5">Eligible for <span x-text="dest"></span></x-badge></div>
                             <div class="text-right"><p class="font-semibold tnum">{{ usd($p['price']) }}</p><p class="text-xs text-stone-500">Qty {{ $qty }}</p></div>
                         </div>

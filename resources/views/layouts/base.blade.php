@@ -31,12 +31,28 @@
     <style>
         [x-cloak] { display: none !important; }
         @media (min-width: 1024px) { nav[x-cloak] { display: block !important; } }
+        body { background: #fbfaf6; }
+        h1, h2 { text-wrap: balance; letter-spacing: -.015em; }
+        :focus-visible { outline: 2px solid #197d68; outline-offset: 2px; }
+        /* The arch of a Kandyan doorway: used wherever a photo leads somewhere. */
+        .arch { border-radius: 10rem 10rem 1.25rem 1.25rem; }
+        .rail { display: flex; align-items: flex-start; scroll-padding-inline: 1rem; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: #cfc8b8 transparent; padding-bottom: .75rem; }
+        .rail > * { scroll-snap-align: start; flex: none; }
+        @media (prefers-reduced-motion: no-preference) {
+            @view-transition { navigation: auto; }
+            .photo { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+            .group:hover .photo { transform: scale(1.06); }
+            @supports (animation-timeline: view()) {
+                .rise { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
+                @keyframes rise { from { opacity: .35; transform: translateY(28px); } }
+            }
+        }
         .tnum { font-variant-numeric: tabular-nums; }
         .scroll-thin::-webkit-scrollbar { height: 6px; width: 6px; }
         .scroll-thin::-webkit-scrollbar-thumb { background: #d6d3d1; border-radius: 9999px; }
     </style>
 </head>
-<body class="min-h-full bg-stone-50 text-stone-800 font-sans antialiased">
+<body class="min-h-full text-stone-800 font-sans antialiased">
     @include('partials.proto-bar')
     @yield('body')
     @include('partials.toast')

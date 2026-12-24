@@ -48,7 +48,7 @@
         <aside class="lg:sticky lg:top-24 self-start">
             <x-card title="Order total">
                 <div class="flex gap-3 pb-4 border-b border-stone-100">
-                    <x-art pattern="batik" class="h-14 w-14 rounded-lg"/><x-art pattern="stripes" class="h-14 w-14 rounded-lg"/>
+                    <x-art pattern="batik" :photo="$demo['products']['batik-wall-hanging']['photo']" class="h-14 w-14 rounded-lg"/><x-art pattern="stripes" class="h-14 w-14 rounded-lg"/>
                     <p class="text-xs text-stone-500 self-center">Wall hanging $42.00<br>Table runner $18.00</p>
                 </div>
                 <dl class="mt-4 space-y-2 text-sm">

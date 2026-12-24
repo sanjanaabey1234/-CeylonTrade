@@ -1,7 +1,7 @@
 @extends('layouts.shop', ['title' => $m['name']])
 
 @section('content')
-<x-art :pattern="$m['pattern']" class="h-56 md:h-72"/>
+<div class="flex h-56 gap-1 md:h-72">@forelse ($m['photos'] as $ph)<x-art :photo="$ph" :eager="true" class="flex-1 {{ $loop->index > 1 ? 'hidden md:block' : '' }}"/>@empty<x-art :pattern="$m['pattern']" class="flex-1"/>@endforelse</div>
 <div class="mx-auto max-w-7xl px-4">
     <div class="-mt-14 relative rounded-2xl bg-white ring-1 ring-stone-200 shadow-sm p-6 md:flex gap-6 items-center">
         <span class="grid h-20 w-20 shrink-0 place-items-center rounded-xl bg-brand-700 font-display text-3xl text-white">{{ substr($m['name'], 0, 1) }}</span>

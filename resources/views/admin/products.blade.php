@@ -6,7 +6,7 @@
     @foreach (['handmade-paper-journal', 'kolam-mask'] as $slug)
         @php $p = $demo['products'][$slug]; @endphp
         <x-card x-data="{ d: '{{ $p['status'] === 'Blocked' ? 'Blocked' : '' }}' }">
-            <div class="flex gap-4"><x-art :pattern="$p['pattern']" class="h-24 w-24 rounded-lg"/><div class="flex-1"><p class="font-semibold">{{ $p['name'] }}</p><p class="text-sm text-stone-500">{{ $demo['makers'][$p['maker']]['name'] }} · {{ usd($p['price']) }} · {{ $p['weight'] }} g</p><p class="mt-1 text-xs">Materials: {{ implode(', ', $p['materials']) }}</p></div></div>
+            <div class="flex gap-4"><x-art :pattern="$p['pattern']" :photo="$p['photo'] ?? null" class="h-24 w-24 rounded-lg"/><div class="flex-1"><p class="font-semibold">{{ $p['name'] }}</p><p class="text-sm text-stone-500">{{ $demo['makers'][$p['maker']]['name'] }} · {{ usd($p['price']) }} · {{ $p['weight'] }} g</p><p class="mt-1 text-xs">Materials: {{ implode(', ', $p['materials']) }}</p></div></div>
             @if ($slug === 'kolam-mask')
                 <div class="mt-4 rounded-lg bg-rose-50 p-3 text-sm text-rose-800 ring-1 ring-rose-200">Kaduru wood: wooden masks need a Forest Department export permit. Excluded at launch (D6). Rejected 5 Oct by Nuwan P.</div>
             @else

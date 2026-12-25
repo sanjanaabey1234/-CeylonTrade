@@ -1,13 +1,11 @@
 @extends('layouts.shop', ['title' => 'Sri Lanka’s marketplace'])
 
 @php
-    use App\Support\Catalog;
     use App\Support\ProductPhotos;
     $all = $demo['products'];
     $live = collect($all)->filter(fn ($p) => $p['status'] === 'Live' && $p['photo']);
     $pick = fn (string $dept, int $n) => $live->where('dept', $dept)->unique('category')
         ->sortBy(fn ($p) => array_search($p['category'], array_keys($demo['departments'][$dept]['subs'])))->take($n);
-    $popular = ['mobiles', 'womens-fashion', 'home-living', 'grocery', 'electronics', 'toys'];
     $studio = $demo['makers']['kandy-batik'];
 @endphp
 
@@ -41,57 +39,46 @@
     </div>
 </section>
 
-<section class="mx-auto max-w-7xl px-4 pt-14">
-    <div class="flex flex-wrap items-end justify-between gap-3">
-        <h2 class="font-display text-3xl font-semibold md:text-4xl">What are you looking for?</h2>
-        <a href="/shop/categories" class="text-sm font-semibold text-brand-700 hover:underline">All {{ count($demo['departments']) }} categories</a>
-    </div>
-</section>
-
-<section class="mt-7 bg-brand-950 text-white">
-    <div class="mx-auto max-w-7xl px-4 py-10">
+<section class="bg-white py-12 md:py-14" id="categories" x-data="{ tab: 'handmade',
+        move(e, step) {
+            const tabs = [...this.$refs.tabs.children], i = tabs.indexOf(e.target.closest('[role=tab]'));
+            const to = step === 'first' ? 0 : step === 'last' ? tabs.length - 1 : (i + step + tabs.length) % tabs.length;
+            tabs[to].focus(); tabs[to].click();
+        } }">
+    <div class="mx-auto max-w-7xl px-4">
         <div class="flex flex-wrap items-end justify-between gap-3">
-            <div><h3 class="font-display text-2xl font-semibold md:text-3xl">Handmade & crafts</h3><p class="mt-1 text-sm text-brand-100">From named village workshops, in small batches.</p></div>
-            <a href="/shop/category/handmade" class="text-sm font-semibold text-saffron-300 hover:underline">Shop all handmade</a>
+            <h2 class="font-display text-3xl font-semibold md:text-4xl">What are you looking for?</h2>
+            <a href="/shop/categories" class="text-sm font-semibold text-brand-700 hover:underline">See every subcategory</a>
         </div>
-        <div class="rail mt-7 gap-4" tabindex="0" aria-label="Handmade subcategories">
-            @foreach (array_keys($demo['departments']['handmade']['subs']) as $sub)
-                @include('partials.arch', ['dslug' => 'handmade', 'dark' => true])
+        <div x-ref="tabs" role="tablist" aria-label="Main categories" class="rail -mx-4 mt-6 gap-2 px-4 pt-1 md:mx-0 md:flex-wrap md:overflow-visible md:px-0"
+             @keydown.right.prevent="move($event, 1)" @keydown.left.prevent="move($event, -1)" @keydown.home.prevent="move($event, 'first')" @keydown.end.prevent="move($event, 'last')">
+            @foreach ($demo['departments'] as $dslug => $dep)
+                <button type="button" role="tab" id="tab-{{ $dslug }}" aria-controls="panel-{{ $dslug }}" aria-selected="{{ $loop->first ? 'true' : 'false' }}" :aria-selected="tab === '{{ $dslug }}'" :tabindex="tab === '{{ $dslug }}' ? 0 : -1"
+                        @click="tab = '{{ $dslug }}'; $el.scrollIntoView({ block: 'nearest', inline: 'center' })"
+                        class="flex items-center gap-2 whitespace-nowrap rounded-full py-1.5 pl-1.5 pr-4 text-sm font-medium transition" :class="tab === '{{ $dslug }}' ? 'bg-brand-900 text-white' : 'bg-stone-100 text-stone-800 hover:bg-brand-100'">
+                    <x-art :pattern="$dep['pattern']" :photo="$dep['photo']" class="h-8 w-8 shrink-0 rounded-full"/>{{ $dep['name'] }}
+                </button>
             @endforeach
         </div>
-    </div>
-</section>
 
-<section class="mx-auto max-w-7xl space-y-10 px-4 py-12">
-    @foreach (collect(Catalog::GROUPS)->skip(1) as $gname => $gslugs)
-        <div class="grid gap-4 lg:grid-cols-[170px_1fr] lg:gap-8">
-            <h3 class="font-display text-xl font-semibold text-brand-950 lg:pt-3">{{ $gname }}</h3>
-            <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:gap-4 {{ count($gslugs) === 6 ? 'lg:grid-cols-6' : 'lg:grid-cols-5' }}">
-                @foreach ($gslugs as $dslug)
-                    @php $dep = $demo['departments'][$dslug]; @endphp
-                    <a href="/shop/category/{{ $dslug }}" class="rise group overflow-hidden rounded-2xl bg-white ring-1 ring-stone-200/80 transition hover:shadow-lg hover:ring-brand-300">
-                        <x-art :pattern="$dep['pattern']" :photo="$dep['photo']" class="aspect-square"/>
-                        <span class="block px-3 py-3 text-sm font-semibold leading-tight text-stone-900 group-hover:text-brand-700">{{ $dep['name'] }}</span>
-                    </a>
-                @endforeach
-            </div>
-        </div>
-    @endforeach
-</section>
-
-<section class="bg-white py-14">
-    <div class="mx-auto max-w-7xl px-4" x-data="{ tab: '{{ $popular[0] }}' }">
-        <h2 class="font-display text-3xl font-semibold md:text-4xl">Popular this week</h2>
-        <div class="mt-5 flex flex-wrap gap-2">
-            @foreach ($popular as $dslug)
-                <button type="button" @click="tab = '{{ $dslug }}'" :aria-pressed="tab === '{{ $dslug }}'" class="rounded-full px-4 py-2 text-sm font-medium transition" :class="tab === '{{ $dslug }}' ? 'bg-brand-900 text-white' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'">{{ $demo['departments'][$dslug]['name'] }}</button>
-            @endforeach
-        </div>
-        @foreach ($popular as $dslug)
-            <div x-show="tab === '{{ $dslug }}'" @if (! $loop->first) x-cloak @endif class="mt-7 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
-                @foreach ($pick($dslug, 4) as $slug => $p)
-                    @include('partials.product-card')
-                @endforeach
+        @foreach ($demo['departments'] as $dslug => $dep)
+            <div role="tabpanel" id="panel-{{ $dslug }}" aria-labelledby="tab-{{ $dslug }}" x-show="tab === '{{ $dslug }}'" @if (! $loop->first) x-cloak @endif class="mt-6">
+                <div class="rounded-3xl bg-brand-950 px-5 py-7 text-white md:px-8">
+                    <div class="flex flex-wrap items-end justify-between gap-3">
+                        <div><h3 class="font-display text-2xl font-semibold md:text-3xl">{{ $dep['name'] }}</h3><p class="mt-1 text-sm text-brand-100">{{ $dep['blurb'] }}</p></div>
+                        <a href="/shop/category/{{ $dslug }}" class="text-sm font-semibold text-saffron-300 hover:underline">Shop all {{ $dep['name'] }}</a>
+                    </div>
+                    <div class="rail mt-6 gap-4" tabindex="0" aria-label="{{ $dep['name'] }} subcategories">
+                        @foreach (array_keys($dep['subs']) as $sub)
+                            @include('partials.arch', ['dark' => true])
+                        @endforeach
+                    </div>
+                </div>
+                <div class="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
+                    @foreach ($pick($dslug, 4) as $slug => $p)
+                        @include('partials.product-card')
+                    @endforeach
+                </div>
             </div>
         @endforeach
     </div>

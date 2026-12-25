@@ -78,8 +78,6 @@
                     </div>
                 </div>
                 <a href="/shop/catalogue" class="hover:text-brand-700">Shop all</a>
-                <a href="/shop/category/handmade" class="hover:text-brand-700">Handmade</a>
-                <a href="/shop/category/electronics" class="hover:text-brand-700">Electronics</a>
                 <a href="/wholesale" class="hover:text-brand-700">Wholesale</a>
                 <a href="/shop/makers" class="hover:text-brand-700">Sellers</a>
                 <a href="/sell" class="hover:text-brand-700">Sell with us</a>
@@ -92,7 +90,7 @@
                 <input name="q" value="{{ request('q') }}" aria-label="Search products" placeholder="Search tea, batik, phones…" class="h-10 w-full rounded-full border-0 bg-stone-100 pl-11 pr-4 text-sm focus:ring-2 focus:ring-brand-600">
             </form>
             <nav class="-mx-4 mt-1 flex gap-1 overflow-x-auto px-3 text-sm font-medium text-stone-700" style="scrollbar-width:none" aria-label="Shop">
-                @foreach ([['Categories', '/shop/categories'], ['Shop all', '/shop/catalogue'], ['Handmade', '/shop/category/handmade'], ['Wholesale', '/wholesale'], ['Sellers', '/shop/makers'], ['Sell with us', '/sell']] as [$l, $h])
+                @foreach ([['Categories', '/shop/categories'], ['Shop all', '/shop/catalogue'], ['Wholesale', '/wholesale'], ['Sellers', '/shop/makers'], ['Sell with us', '/sell']] as [$l, $h])
                     <a href="{{ $h }}" class="whitespace-nowrap rounded-full px-3 py-2 {{ request()->is(ltrim($h, '/')) ? 'bg-brand-50 text-brand-800' : '' }}">{{ $l }}</a>
                 @endforeach
             </nav>
